@@ -4,6 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Where to open one delivery kitchen in Bangalore</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Kalam:wght@400;700&family=Mukta:wght@400;600;700&display=swap" rel="stylesheet"><!--/skin-fonts-->
+
+
 <meta name="description" content="Founder's office case on 9,355 Zomato delivery outlets: Kalyan Nagar + Kammanahalli, Kerala meals and rolls.">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Where to open one delivery kitchen in Bangalore">
@@ -70,102 +73,99 @@
   @media (max-width: 720px) { .tiles { grid-template-columns: 1fr 1fr; } .two { grid-template-columns: 1fr; } h1 { font-size: 30px; } }
 
 
-  /* ---- case hero + nav (tools/hero.py) ---- */
-  .x { --x-bg:var(--paper); --x-ink:var(--ink); --x-ink2:var(--ink2); --x-acc:var(--hi); --x-acc2:var(--seq-1); --x-line:var(--rule);
-       --x-card:var(--card); --x-muted:var(--muted); --x-glow:rgba(37,125,224,.18); }
-  .xnav { position: sticky; top: 0; z-index: 50; display: flex; align-items: center; gap: 14px; padding: 10px 20px;
-          background: color-mix(in srgb, var(--x-bg) 82%, transparent); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
-          border-bottom: 1px solid var(--x-line); font: 13px/1.2 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
-  .xnav .brand { font-weight: 700; color: var(--x-ink); white-space: nowrap; text-decoration: none; }
-  .xnav .brand span { color: var(--x-ink2); font-weight: 400; }
+
+
+  /* ==== skin (tools/skins.py) ==== */
+  html { scroll-behavior: smooth; } #evidence { scroll-margin-top: 64px; }
+  .xnav { position: sticky; top: 0; z-index: 60; display: flex; align-items: center; gap: 14px; padding: 10px 18px; }
+  .xnav .brand { font-weight: 800; white-space: nowrap; text-decoration: none; color: inherit; }
   .xnav .cases { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; margin-left: auto; }
-  .xnav .cases a { white-space: nowrap; text-decoration: none; color: var(--x-ink2); padding: 7px 12px; border-radius: 999px;
-                   border: 1px solid transparent; transition: background .2s, color .2s, border-color .2s; }
-  .xnav .cases a:hover { color: var(--x-ink); border-color: var(--x-line); }
-  .xnav .cases a[aria-current] { color: var(--x-bg); background: var(--x-ink); }
-  .xnav .cases a small { opacity: .65; margin-left: 4px; }
-  .xbar { position: absolute; left: 0; bottom: -1px; height: 2px; width: 100%; background: var(--x-acc);
-          transform-origin: 0 50%; transform: scaleX(0); }
-  .xhero { position: relative; overflow: hidden; min-height: calc(100vh - 50px); display: flex; flex-direction: column;
-           justify-content: center; padding: 56px 24px 72px; border-bottom: 1px solid var(--x-line); }
-  .xhero::before { content: ""; position: absolute; inset: -30% -10% auto auto; width: 70vw; height: 70vw; max-width: 900px; max-height: 900px;
-           background: radial-gradient(closest-side, var(--x-glow), transparent); pointer-events: none; animation: xdrift 14s ease-in-out infinite alternate; }
-  @keyframes xdrift { to { transform: translate(-12%, 10%) scale(1.1); } }
-  .xhero-in { position: relative; max-width: 1120px; width: 100%; margin: 0 auto; display: grid;
-              grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 48px; align-items: center; }
-  .xk { font: 600 12.5px/1 ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: .14em; text-transform: uppercase; color: var(--x-acc); }
-  .xt { font-family: Georgia, "Times New Roman", serif; font-size: clamp(34px, 5.2vw, 62px); line-height: 1.04; letter-spacing: -.02em; margin: 18px 0 20px;
-        font-weight: 700; color: var(--x-ink); }
-  .xt em { font-style: normal; color: var(--x-acc); }
-  .xs { font-size: 17.5px; line-height: 1.6; color: var(--x-ink2); max-width: 560px; margin: 0; }
-  .xcta { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 28px; }
-  .xcta a { text-decoration: none; font: 600 14.5px/1 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; padding: 13px 18px; border-radius: 10px;
-            border: 1px solid var(--x-line); color: var(--x-ink); background: var(--x-card); transition: transform .15s, border-color .15s; }
-  .xcta a:hover { transform: translateY(-2px); border-color: var(--x-acc); }
-  .xcta a.p { background: var(--x-acc); border-color: var(--x-acc); color: #fff; }
-  .xviz { position: relative; background: var(--x-card); border: 1px solid var(--x-line); border-radius: 18px; padding: 26px;
-          box-shadow: 0 30px 80px -40px var(--x-glow); }
-  .xviz h3 { margin: 0 0 4px; font: 600 12.5px/1.3 ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: .1em; text-transform: uppercase; color: var(--x-ink2); }
-  .xbig { font-family: Georgia, "Times New Roman", serif; font-weight: 700; font-size: clamp(44px, 6vw, 76px); line-height: 1; color: var(--x-ink); font-variant-numeric: tabular-nums; }
-  .xbig small { font-size: .42em; color: var(--x-ink2); font-weight: 500; }
-  .xcap { font-size: 14px; color: var(--x-ink2); margin-top: 8px; line-height: 1.45; }
-  .xrow + .xrow { margin-top: 22px; padding-top: 20px; border-top: 1px dashed var(--x-line); }
-  .xdots { display: grid; grid-template-columns: repeat(16, 1fr); gap: 6px; margin-top: 12px; }
-  .xdots i { aspect-ratio: 1; border-radius: 50%; border: 2px solid var(--x-muted); opacity: 0; transform: scale(.2);
-             transition: opacity .35s, transform .45s cubic-bezier(.3,1.6,.5,1); }
-  .xdots i.on { opacity: 1; transform: scale(1); }
-  .xdots i.hit { background: var(--x-acc); border-color: var(--x-acc); box-shadow: 0 0 0 6px var(--x-glow); }
-  .xwaf { display: grid; grid-template-columns: repeat(10, 1fr); gap: 4px; margin-top: 12px; }
-  .xwaf i { aspect-ratio: 1; border-radius: 3px; background: var(--x-line); transition: background .25s, transform .25s; }
-  .xwaf i.on { background: var(--x-acc); transform: scale(1.06); }
-  .xpair { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
-  .xrings { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; align-items: end; }
-  .xrings svg { width: 100%; height: auto; display: block; }
-  .xrings .lab { text-align: center; font-size: 14px; color: var(--x-ink2); margin-top: 6px; line-height: 1.4; }
-  .xmult { margin-top: 18px; padding: 14px 16px; border-radius: 12px; background: var(--x-glow); color: var(--x-ink); font-size: 15px; }
-  .xmult b { font-size: 22px; color: var(--x-acc); }
-  .xslope { display: grid; grid-template-columns: 150px 1fr 54px; gap: 6px 12px; align-items: center; margin-top: 12px; font-size: 14px; }
-  .xslope .nm { color: var(--x-ink); }
-  .xslope .tr { position: relative; height: 12px; border-radius: 6px; background: var(--x-line); overflow: hidden; }
-  .xslope .tr b { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 6px; background: var(--x-muted); transition: width 1.2s cubic-bezier(.2,.8,.2,1); }
-  .xslope .tr b.hot { background: var(--x-acc2); }
-  .xslope .v { text-align: right; font-variant-numeric: tabular-nums; font-weight: 700; color: var(--x-ink); }
-  .xper { display: flex; gap: 8px; margin-top: 14px; }
-  .xper button { font: 600 13px system-ui, sans-serif; padding: 8px 12px; border-radius: 8px; border: 1px solid var(--x-line);
-                 background: transparent; color: var(--x-ink2); cursor: pointer; }
-  .xper button[aria-pressed="true"] { background: var(--x-ink); color: var(--x-bg); border-color: var(--x-ink); }
-  .xscroll { position: absolute; left: 50%; bottom: 20px; transform: translateX(-50%); font: 12px ui-monospace, Menlo, monospace;
-             letter-spacing: .14em; color: var(--x-ink2); text-decoration: none; display: flex; flex-direction: column; align-items: center; gap: 6px; }
-  .xscroll::after { content: ""; width: 1px; height: 34px; background: linear-gradient(var(--x-ink2), transparent); animation: xpulse 1.8s ease-in-out infinite; }
-  @keyframes xpulse { 0%,100% { opacity: .3; transform: scaleY(.6); transform-origin: top; } 50% { opacity: 1; transform: scaleY(1); } }
-  .xin > * { opacity: 0; transform: translateY(18px); animation: xup .8s cubic-bezier(.2,.8,.2,1) forwards; }
-  .xin > *:nth-child(2) { animation-delay: .08s; } .xin > *:nth-child(3) { animation-delay: .16s; } .xin > *:nth-child(4) { animation-delay: .24s; }
-  @keyframes xup { to { opacity: 1; transform: none; } }
-  .x-rv { opacity: 0; transform: translateY(26px); transition: opacity .7s ease, transform .7s cubic-bezier(.2,.8,.2,1); }
+  .xnav .cases::-webkit-scrollbar { display: none; }
+  .xnav .cases a { white-space: nowrap; text-decoration: none; color: inherit; padding: 7px 12px; border-radius: 999px; opacity: .78; }
+  .xnav .cases a:hover { opacity: 1; }
+  .xnav .cases a[aria-current] { opacity: 1; }
+  .xnav .cases a small { opacity: .7; margin-left: 5px; font-weight: 400; }
+  .xbar { position: absolute; left: 0; bottom: -2px; height: 3px; width: 100%; transform-origin: 0 50%; transform: scaleX(0); }
+  .xhero { position: relative; overflow: hidden; }
+  .xcta { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 26px; }
+  .xcta a { text-decoration: none; display: inline-block; transition: transform .15s; }
+  .xcta a:hover { transform: translateY(-3px) rotate(-1deg); }
+  .x-rv { opacity: 0; transform: translateY(28px); transition: opacity .7s ease, transform .8s cubic-bezier(.2,.8,.2,1); }
   .x-rv.x-on { opacity: 1; transform: none; }
-  html { scroll-behavior: smooth; } #evidence { scroll-margin-top: 56px; }
-  @media (max-width: 860px) { .xhero-in { grid-template-columns: 1fr; gap: 32px; } .xhero { min-height: auto; padding-top: 40px; }
-    .xnav .brand span { display: none; } .xscroll { display: none; } .xslope { grid-template-columns: 110px 1fr 46px; } }
-  @media (prefers-reduced-motion: reduce) { .xhero::before, .xscroll::after { animation: none; }
-    .xin > *, .x-rv { opacity: 1 !important; transform: none !important; animation: none !important; transition: none !important; }
-    .xdots i { opacity: 1; transform: none; transition: none; } }
-  @media print { .xnav, .xscroll { display: none; } .x-rv { opacity: 1; transform: none; } }
+  .xpop { opacity: 0; transform: translateY(16px) scale(.96); animation: xpop .7s cubic-bezier(.2,1.3,.4,1) forwards; }
+  @keyframes xpop { to { opacity: 1; transform: none; } }
+  @media (max-width: 860px) { .xnav .brand { display: none; } }
+  @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .001s !important; animation-iteration-count: 1 !important; transition: none !important; }
+    .x-rv, .xpop { opacity: 1 !important; transform: none !important; } }
+  @media print { .xnav { display: none; } .x-rv { opacity: 1; transform: none; } }
+
+  :root, :root:root { color-scheme: light; --paper: #f3e7d1; --card: #fbf4e6; --ink: #2b1d14; --ink2: #6b5646; --rule: #dcc9a8;
+    --grid: #e8dac0; --muted: #bba78a; --hi: #1f6f78; --hi-soft: #dcefee; --track: #eadcc2;
+    --seq-0: #e2f0ef; --seq-1: #9fd0cf; --seq-2: #3f9a9e; --seq-3: #1f6f78; --seq-4: #124a50; }
+  @media (prefers-color-scheme: dark) { :root, :root:root { color-scheme: light; --paper: #f3e7d1; --card: #fbf4e6; --ink: #2b1d14; --ink2: #6b5646;
+    --rule: #dcc9a8; --grid: #e8dac0; --muted: #bba78a; --hi: #1f6f78; --hi-soft: #dcefee; --track: #eadcc2;
+    --seq-0: #e2f0ef; --seq-1: #9fd0cf; --seq-2: #3f9a9e; --seq-3: #1f6f78; --seq-4: #124a50; } }
+  body { background: var(--paper) url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.07 0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>"); font-family: Mukta, "Segoe UI", sans-serif; }
+  h2 { font-family: "Rozha One", Georgia, serif !important; font-weight: 400 !important; font-size: 32px !important; position: relative; display: inline-block; }
+  h2::after { content: ""; position: absolute; left: -4px; right: -8px; bottom: 2px; height: 10px; z-index: -1; border-radius: 40% 60% 50% 50%;
+    background: #e9a93a; opacity: .45; transform: rotate(-.6deg); }
+  .card, .tile { border-radius: 255px 14px 225px 14px / 14px 225px 14px 255px !important; border: 2px solid #3b2a1e !important; background: var(--card) !important;
+    box-shadow: 5px 6px 0 rgba(59,42,30,.18); }
+  .tiles { gap: 14px !important; background: none !important; border: 0 !important; }
+  .tile .n { font-family: "Rozha One", Georgia, serif !important; color: #b4472a; }
+  .xnav { background: #2b1d14; color: #f3e7d1; font: 600 13.5px Mukta, sans-serif; border-bottom: 3px solid #e9a93a; }
+  .xnav .cases a[aria-current] { background: #e9a93a; color: #2b1d14; }
+  .xbar { background: #c2502a; }
+  .bh { background: #f0dcb8 url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.1 0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>"); padding: 54px 24px 0; }
+  .bh-in { max-width: 1180px; margin: 0 auto; display: grid; grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr); gap: 40px; align-items: end; }
+  .bh-k { font: 700 15px Kalam, cursive; color: #1f6f78; letter-spacing: .02em; }
+  .bh-k b { background: #1f6f78; color: #fbf4e6; padding: 3px 10px; border-radius: 4px 12px 4px 12px; margin-right: 8px; font-weight: 700; }
+  .bh h1 { font-family: "Rozha One", Georgia, serif; font-weight: 400; font-size: clamp(40px, 5.4vw, 70px); line-height: 1.02; margin: 18px 0 10px; color: #2b1d14; }
+  .bh h1 span { color: #b4472a; display: block; }
+  .bh .tr { font: 400 20px/1.35 Kalam, cursive; color: #6b5646; margin: 0 0 18px; }
+  .bh .sub { font-size: 17.5px; line-height: 1.6; color: #4a382b; max-width: 540px; margin: 0; }
+  .bh .xcta a { font: 700 15px Mukta, sans-serif; padding: 12px 18px; border: 2px solid #2b1d14; color: #2b1d14; background: #fbf4e6;
+    border-radius: 14px 4px 14px 4px; box-shadow: 4px 4px 0 #2b1d14; }
+  .bh .xcta a.c1 { background: #c2502a; color: #fff8ec; }
+  .bh-art { position: relative; }
+  .bh-art svg { width: 100%; height: auto; display: block; filter: drop-shadow(0 18px 24px rgba(59,42,30,.25)); }
+  .bh-note { position: absolute; font: 700 17px/1.15 Kalam, cursive; color: #2b1d14; background: #fff4cf; padding: 10px 12px 12px;
+    box-shadow: 3px 4px 0 rgba(0,0,0,.15); transform: rotate(-4deg); border: 1.5px solid #3b2a1e; }
+  .bh-note small { display: block; font-weight: 400; font-size: 14px; }
+  .bh-note.n1 { left: 3%; top: 4%; } .bh-note.n2 { right: 2%; top: 49%; transform: rotate(3deg); background: #e3f3f1; }
+  .bh-band { margin: 34px -24px 0; background: #6f9fb0 url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.1 0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>"); border-top: 3px solid #2b1d14; padding: 26px 24px 30px; }
+  .bh-band div { max-width: 1180px; margin: 0 auto; display: flex; align-items: baseline; gap: 26px; flex-wrap: wrap; }
+  .bh-band b { font: 700 clamp(30px, 4vw, 50px)/1.05 Mukta, sans-serif; color: #1e1a17; letter-spacing: -.01em; }
+  .bh-band span { font-size: 17px; color: #10262d; max-width: 520px; }
+  .dabba { opacity: 0; transform: translateY(-60px); transition: opacity .3s, transform .6s cubic-bezier(.3,1.5,.5,1); transform-box: fill-box; }
+  .dabba.on { opacity: 1; transform: none; }
+  .star { opacity: 0; transition: opacity .5s; } .star.on { opacity: 1; animation: twinkle 1.6s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+  @keyframes twinkle { 50% { transform: scale(1.25) rotate(12deg); } }
+  @media (max-width: 860px) { .bh-in { grid-template-columns: 1fr; } .bh-note { font-size: 14px; } }
+
+  .wrap > .kicker, .wrap > h1, .wrap > .lede { display: none !important; }
 </style>
 </head>
 <body>
-<nav class="xnav x" aria-label="Case studies"><a class="brand" href="https://github.com/piku020505">Case files <span>· Pravin Kumar Mahato</span></a><div class="cases"><a href="https://piku020505.github.io/bangalore-kitchen-gap/" aria-current="page">Delivery kitchen<small>Founder's office</small></a><a href="https://piku020505.github.io/olist-late-deliveries/">Late deliveries<small>Strategy & ops</small></a><a href="https://piku020505.github.io/instacart-habits/">Weekly habit<small>Growth & CRM</small></a><a href="https://piku020505.github.io/noisefit-review-roadmap/">Reviews to roadmap<small>Product</small></a></div><div class="xbar"></div></nav>
-<header class="xhero x" id="top">
-  <div class="xhero-in">
-    <div class="xin">
-      <div class="xk">Founder's office case · 9,355 Zomato delivery outlets</div>
-      <h1 class="xt">30 Kerala kitchens deliver to Kalyan Nagar.<br><em>Not one is rated 4.0+.</em></h1>
-      <p class="xs">Where should one new delivery kitchen open in Bangalore, and what should it sell? The answer is a two-brand kitchen in Kalyan Nagar + Kammanahalli, selling Kerala meals and rolls.</p>
-      <div class="xcta"><a class="p" href="#evidence">See the evidence ↓</a><a href="https://github.com/piku020505/bangalore-kitchen-gap/blob/main/memo.md">Read the memo</a><a href="https://github.com/piku020505/bangalore-kitchen-gap">Code &amp; data</a></div>
+<!--skin--><nav class="xnav" aria-label="Case studies"><a class="brand" href="https://github.com/piku020505">CASE FILES · Pravin Kumar Mahato</a><div class="cases"><a href="https://piku020505.github.io/bangalore-kitchen-gap/" aria-current="page">Delivery kitchen<small>Founder's office</small></a><a href="https://piku020505.github.io/olist-late-deliveries/">Late deliveries<small>Strategy & ops</small></a><a href="https://piku020505.github.io/instacart-habits/">Weekly habit<small>Growth & CRM</small></a><a href="https://piku020505.github.io/noisefit-review-roadmap/">Reviews to roadmap<small>Product</small></a></div><div class="xbar"></div></nav>
+<header class="xhero bh" id="top">
+  <div class="bh-in">
+    <div class="xpop">
+      <div class="bh-k"><b>Ghar ka hisaab</b>Founder's office case · 9,355 Zomato delivery outlets</div>
+      <h1>Kalyan Nagar mein achha Kerala khana?<span>30 options. Ek bhi 4.0+ nahi.</span></h1>
+      <p class="tr">“Good Kerala food in Kalyan Nagar? 30 places deliver there. Not one is rated 4.0 or higher.”</p>
+      <p class="sub">If we open one delivery-only kitchen in Bangalore, where should it be and what should it sell? The data points to a two-brand kitchen in Kalyan Nagar + Kammanahalli, selling Kerala meals and rolls.</p>
+      <div class="xcta "><a class="c1" href="#evidence">See the evidence ↓</a><a class="c2" href="https://github.com/piku020505/bangalore-kitchen-gap/blob/main/memo.md">Read the memo</a><a class="c3" href="https://github.com/piku020505/bangalore-kitchen-gap">Code &amp; data</a></div>
     </div>
-    <div class="xviz" id="xviz" data-viz="bangalore"></div>
+    <div class="bh-art xpop" style="animation-delay:.15s">
+      <svg id="shelf" viewBox="0 0 600 520" role="img" aria-label="Kitchen shelves: 30 steel dabbas for the Kerala outlets delivering to Kalyan Nagar, none rated 4.0 or higher; 32 jars for the roll outlets, one rated 4.0 or higher."></svg>
+      <div class="bh-note n1">Kerala khana<small>30 dabbe · 0 rated 4.0+</small></div>
+      <div class="bh-note n2">Rolls<small>32 jars · sirf 1 rated 4.0+</small></div>
+    </div>
   </div>
-  <a class="xscroll" href="#evidence">SCROLL</a>
+  <div class="bh-band"><div><b>Demand hai. Quality nahi.</b><span>Those 62 outlets have collected <strong id="blr-r">6,144</strong> ratings between them, so people are ordering. Only one of them is rated 4.0+.</span></div></div>
 </header>
+<!--/skin-->
 <div class="wrap" id="evidence">
   <div class="kicker">Founder's office case · Zomato Bangalore listings</div>
   <h1>If we open one delivery-only kitchen in Bangalore, where should it be and what should it sell?</h1>
@@ -334,110 +334,82 @@ function showTip(tip, card, evt, lines) {
 </script>
 
 
+<!--skin-js-->
 <script>
-/* case hero, nav, progress and reveals (tools/hero.py) */
+/* skin: nav progress, reveals and hero (tools/skins.py) */
 (function () {
   var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  window.__x = { reduce: reduce,
+    later: function (fn, ms) { if (reduce) fn(); else setTimeout(fn, ms); },
+    count: function (el, to, dec, ms, suf) {
+      var f = function (v) { return v.toLocaleString("en-US", { minimumFractionDigits: dec, maximumFractionDigits: dec }) + (suf || ""); };
+      if (reduce) { el.textContent = f(to); return; }
+      var t0 = null; requestAnimationFrame(function st(t) { if (!t0) t0 = t; var p = Math.min(1, (t - t0) / ms);
+        el.textContent = f(to * (1 - Math.pow(1 - p, 3))); if (p < 1) requestAnimationFrame(st); }); },
+    svg: function (tag, attrs, parent) { var e = document.createElementNS("http://www.w3.org/2000/svg", tag);
+      for (var k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; },
+    el: function (tag, cls, txt, parent) { var e = document.createElement(tag); if (cls) e.className = cls;
+      if (txt != null) e.textContent = txt; if (parent) parent.appendChild(e); return e; } };
   var bar = document.querySelector(".xbar");
-  function onScroll() {
-    var h = document.documentElement, max = h.scrollHeight - h.clientHeight;
-    if (bar) bar.style.transform = "scaleX(" + (max > 0 ? Math.min(1, h.scrollTop / max) : 0) + ")";
-  }
+  function onScroll() { var h = document.documentElement, m = h.scrollHeight - h.clientHeight;
+    if (bar) bar.style.transform = "scaleX(" + (m > 0 ? Math.min(1, h.scrollTop / m) : 0) + ")"; }
   addEventListener("scroll", onScroll, { passive: true }); onScroll();
-
-  function count(el, to, dec, ms, suffix) {
-    var fmt = function (v) { return v.toLocaleString("en-US", { minimumFractionDigits: dec, maximumFractionDigits: dec }) + (suffix || ""); };
-    if (reduce) { el.textContent = fmt(to); return; }
-    var t0 = null;
-    function step(t) { if (!t0) t0 = t; var p = Math.min(1, (t - t0) / ms), e = 1 - Math.pow(1 - p, 3);
-      el.textContent = fmt(to * e); if (p < 1) requestAnimationFrame(step); }
-    requestAnimationFrame(step);
-  }
-  function later(fn, ms) { if (reduce) fn(); else setTimeout(fn, ms); }
-  var V = document.getElementById("xviz"), kind = V && V.getAttribute("data-viz");
-
-  function el(tag, cls, txt) { var e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; }
-
-  if (kind === "bangalore") {
-    [["Kerala outlets delivering there", 30, 0], ["Roll outlets delivering there", 32, 1]].forEach(function (r, ri) {
-      var row = el("div", "xrow"); row.appendChild(el("h3", null, r[0]));
-      var big = el("div", "xbig"); var n = el("span", null, "0"); big.appendChild(n); big.appendChild(el("small", null, " of " + r[1] + " rated 4.0+"));
-      row.appendChild(big);
-      var g = el("div", "xdots"); var dots = [];
-      for (var i = 0; i < r[1]; i++) { var d = el("i"); d.title = i < r[2] ? "Rated 4.0+" : "Rated below 4.0 or not rated"; g.appendChild(d); dots.push(d); }
-      row.appendChild(g); V.appendChild(row);
-      dots.forEach(function (d, i) { later(function () { d.classList.add("on"); }, 250 + ri * 500 + i * 28); });
-      later(function () { for (var i = 0; i < r[2]; i++) dots[i].classList.add("hit"); n.textContent = r[2]; }, 1500 + ri * 500);
-    });
-    var tot = el("div", "xcap"); var c = el("b", null, "0"); tot.appendChild(c);
-    tot.appendChild(document.createTextNode(" ratings collected by those 62 outlets. The demand is real; the quality isn't there."));
-    tot.style.marginTop = "18px"; V.appendChild(tot); later(function () { count(c, 6144, 0, 1600); }, 900);
-  }
-
-  if (kind === "olist") {
-    var wrap = el("div", "xpair");
-    [["All delivered orders", 6.8, 7, "arrived late"], ["All 1-2 star reviews", 32.5, 33, "came from late orders"]].forEach(function (r, ri) {
-      var col = el("div"); col.appendChild(el("h3", null, r[0]));
-      var big = el("div", "xbig"); var n = el("span", null, "0.0%"); big.appendChild(n); col.appendChild(big);
-      col.appendChild(el("div", "xcap", r[3]));
-      var w = el("div", "xwaf"); var cells = [];
-      for (var i = 0; i < 100; i++) { var c = el("i"); w.appendChild(c); cells.push(c); }
-      col.appendChild(w); wrap.appendChild(col);
-      later(function () { count(n, r[1], 1, 1400, "%"); for (var i = 0; i < r[2]; i++) (function (k) { later(function () { cells[k].classList.add("on"); }, k * 38); })(i); }, 300 + ri * 700);
-    });
-    V.appendChild(wrap);
-    var note = el("div", "xcap", "Each square is about 1% of the total. Median time with the carrier: 26.2 days for late orders, 7.0 for on-time ones.");
-    note.style.marginTop = "16px"; V.appendChild(note);
-  }
-
-  if (kind === "instacart") {
-    V.appendChild(el("h3", null, "Became weekly regulars, by when the 2nd order came"));
-    var rings = el("div", "xrings");
-    var NS = "http://www.w3.org/2000/svg", R = 54, C = 2 * Math.PI * R;
-    [["within 7 days", 46.36, "var(--x-acc)"], ["after 30+ days", 10.39, "var(--x-muted)"]].forEach(function (r, ri) {
-      var box = el("div"); var s = document.createElementNS(NS, "svg"); s.setAttribute("viewBox", "0 0 140 140");
-      s.setAttribute("role", "img"); s.setAttribute("aria-label", r[1].toFixed(1) + "% became weekly regulars when the second order came " + r[0]);
-      var bg = document.createElementNS(NS, "circle"); bg.setAttribute("cx", 70); bg.setAttribute("cy", 70); bg.setAttribute("r", R);
-      bg.setAttribute("fill", "none"); bg.setAttribute("stroke", "var(--x-line)"); bg.setAttribute("stroke-width", 12); s.appendChild(bg);
-      var fg = document.createElementNS(NS, "circle"); fg.setAttribute("cx", 70); fg.setAttribute("cy", 70); fg.setAttribute("r", R);
-      fg.setAttribute("fill", "none"); fg.setAttribute("stroke", r[2]); fg.setAttribute("stroke-width", 12); fg.setAttribute("stroke-linecap", "round");
-      fg.setAttribute("transform", "rotate(-90 70 70)"); fg.style.strokeDasharray = C; fg.style.strokeDashoffset = C;
-      fg.style.transition = reduce ? "none" : "stroke-dashoffset 1.6s cubic-bezier(.2,.8,.2,1)"; s.appendChild(fg);
-      var t = document.createElementNS(NS, "text"); t.setAttribute("x", 70); t.setAttribute("y", 80); t.setAttribute("text-anchor", "middle");
-      t.setAttribute("font-size", 24); t.setAttribute("font-weight", 700); t.setAttribute("fill", "var(--x-ink)"); t.textContent = "0%"; s.appendChild(t);
-      box.appendChild(s); box.appendChild(el("div", "lab", "2nd order " + r[0])); rings.appendChild(box);
-      later(function () { fg.style.strokeDashoffset = C * (1 - r[1] / 100); count(t, r[1], 1, 1600, "%"); }, 300 + ri * 400);
-    });
-    V.appendChild(rings);
-    var m = el("div", "xmult"); var mb = el("b", null, "4.5×"); m.appendChild(mb);
-    m.appendChild(document.createTextNode(" as likely to become a weekly regular. 32.6% of shoppers placed their 2nd order within 7 days."));
-    V.appendChild(m);
-  }
-
-  if (kind === "noisefit") {
-    V.appendChild(el("h3", null, "Share of 1-2 star reviews that mention..."));
-    var rows = [["Watch faces & paywall", 17, 57, true], ["Pairing & connection", 47, 27], ["Data not syncing", 29, 10], ["Notifications", 17, 4], ["Slow, crashes, blank screens", 15, 5]];
-    var grid = el("div", "xslope"), bars = [];
-    rows.forEach(function (r) { grid.appendChild(el("div", "nm", r[0])); var tr = el("div", "tr"); var b = el("b", r[3] ? "hot" : ""); b.style.width = "0%";
-      tr.appendChild(b); grid.appendChild(tr); var v = el("div", "v", "0%"); grid.appendChild(v); bars.push([b, v, r]); });
-    var per = el("div", "xper"); var b1 = el("button", null, "2021-22"), b2 = el("button", null, "Jul 2024 - Dec 2025");
-    per.appendChild(b1); per.appendChild(b2);
-    function show(k) { b1.setAttribute("aria-pressed", k === 1); b2.setAttribute("aria-pressed", k === 2);
-      bars.forEach(function (x) { var val = x[2][k]; x[0].style.width = val + "%"; x[1].textContent = val + "%"; }); }
-    b1.addEventListener("click", function () { auto = false; show(1); }); b2.addEventListener("click", function () { auto = false; show(2); });
-    V.appendChild(per); V.appendChild(grid);
-    var cap = el("div", "xcap", "Reliability complaints fell. Paywall complaints more than tripled. Tap a period to compare."); cap.style.marginTop = "14px"; V.appendChild(cap);
-    var auto = true; later(function () { show(1); }, 250); later(function () { if (auto) show(2); }, reduce ? 0 : 2200);
-  }
-
-  /* scroll reveals for the analysis below the hero */
-  var items = document.querySelectorAll(".wrap > *:not(script):not(style)");
-  if (!reduce && "IntersectionObserver" in window) {
-    var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("x-on"); io.unobserve(e.target); } }); },
-      { rootMargin: "0px 0px -8% 0px", threshold: 0.04 });
-    items.forEach(function (it) { it.classList.add("x-rv"); io.observe(it); });
-  }
+  document.addEventListener("DOMContentLoaded", function () {
+    var items = document.querySelectorAll(".wrap > *:not(script):not(style)");
+    if (!reduce && "IntersectionObserver" in window) {
+      var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("x-on"); io.unobserve(e.target); } }); },
+        { rootMargin: "0px 0px -6% 0px", threshold: 0.03 });
+      items.forEach(function (it) { it.classList.add("x-rv"); io.observe(it); });
+    }
+  });
 })();
 </script>
+
+<script>
+(function () { var X = window.__x, S = document.getElementById("shelf"); if (!S) return;
+  var defs = X.svg("defs", {}, S);
+  var f = X.svg("filter", { id: "wc", x: "-5%", y: "-5%", width: "110%", height: "110%" }, defs);
+  X.svg("feTurbulence", { type: "fractalNoise", baseFrequency: ".035", numOctaves: "3", result: "t" }, f);
+  X.svg("feDisplacementMap", { in: "SourceGraphic", in2: "t", scale: "6" }, f);
+  var g1 = X.svg("linearGradient", { id: "steel", x1: 0, x2: 1 }, defs);
+  [["0", "#7d8288"], [".45", "#e4e7ea"], ["1", "#8a8f95"]].forEach(function (s) { X.svg("stop", { offset: s[0], "stop-color": s[1] }, g1); });
+  // wall + window + towel
+  X.svg("rect", { x: 0, y: 0, width: 600, height: 520, rx: 22, fill: "#7a4a2c", filter: "url(#wc)" }, S);
+  X.svg("rect", { x: 14, y: 14, width: 572, height: 492, rx: 16, fill: "#8d5a36", filter: "url(#wc)" }, S);
+  X.svg("rect", { x: 30, y: 26, width: 120, height: 92, rx: 6, fill: "#9fd3c7", stroke: "#1f6f78", "stroke-width": 6, filter: "url(#wc)" }, S);
+  X.svg("path", { d: "M90 26 V118 M30 72 H150", stroke: "#1f6f78", "stroke-width": 5 }, S);
+  X.svg("path", { d: "M44 112 q12 -40 34 -60 q6 26 -8 60 z M100 114 q10 -46 36 -62 q2 30 -14 62z", fill: "#3f8a3a", opacity: .85 }, S);
+  X.svg("rect", { x: 520, y: 20, width: 46, height: 110, fill: "#f6ecd6", filter: "url(#wc)" }, S);
+  [40, 52, 98, 110].forEach(function (y) { X.svg("rect", { x: 520, y: y, width: 46, height: 5, fill: "#c2502a" }, S); });
+  function plank(y) {
+    X.svg("rect", { x: 20, y: y, width: 560, height: 18, fill: "#4a2a17", filter: "url(#wc)" }, S);
+    var d = "M20 " + (y + 18); for (var x = 20; x < 580; x += 20) d += " q10 14 20 0"; X.svg("path", { d: d, fill: "#e9d3ad", stroke: "#4a2a17", "stroke-width": 2 }, S);
+  }
+  plank(250); plank(478);
+  var dabbas = [], jars = [];
+  // 30 steel dabbas (Kerala outlets): 2 rows of 15 on the top shelf
+  for (var i = 0; i < 30; i++) { var r = Math.floor(i / 15), c = i % 15, x = 34 + c * 36.5, y = 250 - (r ? 46 : 92);
+    var g = X.svg("g", { class: "dabba" }, S);
+    X.svg("rect", { x: x, y: y + 8, width: 30, height: 38, rx: 4, fill: "url(#steel)", stroke: "#4b5056", "stroke-width": 1.4 }, g);
+    X.svg("ellipse", { cx: x + 15, cy: y + 8, rx: 16, ry: 5, fill: "#c9cdd2", stroke: "#4b5056", "stroke-width": 1.4 }, g);
+    X.svg("rect", { x: x + 11, y: y + 1, width: 8, height: 5, rx: 2, fill: "#6f747a" }, g);
+    var t = X.svg("title", {}, g); t.textContent = "Kerala outlet delivering to Kalyan Nagar: rated below 4.0 or not rated";
+    dabbas.push(g); }
+  // 32 achaar jars (roll outlets): 2 rows of 16 on the bottom shelf
+  var glazes = ["#d9a441", "#b4472a", "#2f6f9f", "#e7c76b"];
+  for (var j = 0; j < 32; j++) { var rr = Math.floor(j / 16), cc = j % 16, xx = 30 + cc * 34.5, yy = 478 - (rr ? 50 : 100);
+    var gg = X.svg("g", { class: "dabba" }, S), hit = (j === 23);
+    X.svg("path", { d: "M" + (xx + 4) + " " + (yy + 14) + " q-6 16 0 34 h22 q6 -18 0 -34 z", fill: hit ? "#f2c230" : "#f4ead3", stroke: "#3b2a1e", "stroke-width": 1.4 }, gg);
+    X.svg("rect", { x: xx + 6, y: yy + 6, width: 18, height: 9, rx: 2, fill: hit ? "#b4472a" : glazes[j % 4], stroke: "#3b2a1e", "stroke-width": 1.2 }, gg);
+    X.svg("circle", { cx: xx + 15, cy: yy + 32, r: 5, fill: "none", stroke: hit ? "#b4472a" : glazes[(j + 1) % 4], "stroke-width": 2 }, gg);
+    var tt = X.svg("title", {}, gg); tt.textContent = hit ? "Roll outlet rated 4.0+ (the only one)" : "Roll outlet: rated below 4.0 or not rated";
+    if (hit) { var st = X.svg("path", { class: "star", d: "M" + (xx + 15) + " " + (yy - 22) + " l4 9 10 1 -8 6 3 10 -9 -6 -9 6 3 -10 -8 -6 10 -1z", fill: "#f2c230", stroke: "#3b2a1e", "stroke-width": 1.2 }, S); jars.star = st; }
+    jars.push(gg); }
+  dabbas.concat(jars).forEach(function (d, k) { X.later(function () { d.classList.add("on"); }, 300 + k * 32); });
+  X.later(function () { if (jars.star) jars.star.classList.add("on"); }, 300 + 62 * 32 + 200);
+  var r = document.getElementById("blr-r"); if (r) X.later(function () { X.count(r, 6144, 0, 1600); }, 700);
+})();
+</script>
+<!--/skin-js-->
 </body>
 </html>

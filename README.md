@@ -1,5 +1,7 @@
 # Where to open one delivery kitchen in Bangalore
 
+[![Where to open one delivery kitchen in Bangalore](docs/cover.png)](https://piku020505.github.io/bangalore-kitchen-gap/)
+
 A founder's office style case: if we can open **one** delivery-only kitchen in Bangalore, which area should it serve and what should it sell?
 
 **Short answer:** Kalyan Nagar + Kammanahalli, with two brands run from one kitchen, Kerala meals and rolls. Of the 30 Kerala outlets that deliver there, none is rated 4.0 or higher. Of the 32 roll outlets, one is. Between them, those outlets have collected 6,144 ratings, so people are clearly ordering.
@@ -46,3 +48,9 @@ python src/build_page.py
 - The listings are a snapshot from around 2019, so the specific gaps may have closed since. The method is the part meant to be reused: point it at a fresh scrape and it runs the same way.
 - Ratings measure engagement, not orders, and older outlets have had longer to collect them.
 - There's no cost or rent data, so this covers where demand is going unmet. Whether a kitchen there would pay off is a separate question.
+
+## Other cases in this series
+
+- [What late deliveries cost a marketplace](https://github.com/piku020505/olist-late-deliveries) (Strategy & ops)
+- [Turning early grocery orders into a weekly habit](https://github.com/piku020505/instacart-habits) (Growth & CRM)
+- [From app reviews to a roadmap: NoiseFit](https://github.com/piku020505/noisefit-review-roadmap) (Product)

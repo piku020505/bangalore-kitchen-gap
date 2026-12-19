@@ -1,0 +1,1 @@
+Put `zomato.csv` here. It's the Zomato Bangalore restaurants file from Kaggle (absin7/zomato-bangalore-dataset), which is also mirrored on Hugging Face as jason1966/absin7_zomato-bangalore-dataset. It's about 550 MB, so it isn't committed.

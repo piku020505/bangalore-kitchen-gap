@@ -1,0 +1,19 @@
+{
+  "rows_in_file": 51717,
+  "unique_restaurants": 12499,
+  "delivery_outlets": 9355,
+  "delivery_zones": 30,
+  "zone_listings": 25877,
+  "outlets_in_model": 9311,
+  "outlets_in_model_no_chains": 6692,
+  "model_r2": 0.317,
+  "city_good_share_pct": 21.1,
+  "good_threshold": 4.0,
+  "catchments": 20,
+  "gap_cuisines": [
+    "Street Food",
+    "Momos",
+    "Rolls",
+    "Kerala"
+  ]
+}

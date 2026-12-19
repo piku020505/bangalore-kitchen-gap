@@ -1,0 +1,436 @@
+zone_a,zone_b,overlap
+BTM,Banashankari,0.007
+BTM,Bannerghatta Road,0.216
+BTM,Basavanagudi,0.081
+BTM,Bellandur,0.002
+BTM,Brigade Road,0.007
+BTM,Brookefield,0.001
+BTM,Church Street,0.001
+BTM,Electronic City,0.001
+BTM,Frazer Town,0.000
+BTM,HSR,0.158
+BTM,Indiranagar,0.002
+BTM,JP Nagar,0.280
+BTM,Jayanagar,0.415
+BTM,Kalyan Nagar,0.000
+BTM,Kammanahalli,0.000
+BTM,Koramangala 4th Block,0.488
+BTM,Koramangala 5th Block,0.582
+BTM,Koramangala 6th Block,0.458
+BTM,Koramangala 7th Block,0.556
+BTM,Lavelle Road,0.001
+BTM,MG Road,0.002
+BTM,Malleshwaram,0.000
+BTM,Marathahalli,0.002
+BTM,New BEL Road,0.000
+BTM,Old Airport Road,0.010
+BTM,Rajajinagar,0.000
+BTM,Residency Road,0.006
+BTM,Sarjapur Road,0.002
+BTM,Whitefield,0.000
+Banashankari,Bannerghatta Road,0.000
+Banashankari,Basavanagudi,0.388
+Banashankari,Bellandur,0.000
+Banashankari,Brigade Road,0.002
+Banashankari,Brookefield,0.000
+Banashankari,Church Street,0.001
+Banashankari,Electronic City,0.000
+Banashankari,Frazer Town,0.001
+Banashankari,HSR,0.000
+Banashankari,Indiranagar,0.000
+Banashankari,JP Nagar,0.084
+Banashankari,Jayanagar,0.138
+Banashankari,Kalyan Nagar,0.000
+Banashankari,Kammanahalli,0.000
+Banashankari,Koramangala 4th Block,0.000
+Banashankari,Koramangala 5th Block,0.000
+Banashankari,Koramangala 6th Block,0.000
+Banashankari,Koramangala 7th Block,0.025
+Banashankari,Lavelle Road,0.020
+Banashankari,MG Road,0.001
+Banashankari,Malleshwaram,0.000
+Banashankari,Marathahalli,0.000
+Banashankari,New BEL Road,0.000
+Banashankari,Old Airport Road,0.000
+Banashankari,Rajajinagar,0.007
+Banashankari,Residency Road,0.013
+Banashankari,Sarjapur Road,0.000
+Banashankari,Whitefield,0.000
+Bannerghatta Road,Basavanagudi,0.040
+Bannerghatta Road,Bellandur,0.001
+Bannerghatta Road,Brigade Road,0.001
+Bannerghatta Road,Brookefield,0.001
+Bannerghatta Road,Church Street,0.001
+Bannerghatta Road,Electronic City,0.001
+Bannerghatta Road,Frazer Town,0.000
+Bannerghatta Road,HSR,0.004
+Bannerghatta Road,Indiranagar,0.001
+Bannerghatta Road,JP Nagar,0.528
+Bannerghatta Road,Jayanagar,0.215
+Bannerghatta Road,Kalyan Nagar,0.000
+Bannerghatta Road,Kammanahalli,0.000
+Bannerghatta Road,Koramangala 4th Block,0.046
+Bannerghatta Road,Koramangala 5th Block,0.084
+Bannerghatta Road,Koramangala 6th Block,0.045
+Bannerghatta Road,Koramangala 7th Block,0.098
+Bannerghatta Road,Lavelle Road,0.001
+Bannerghatta Road,MG Road,0.000
+Bannerghatta Road,Malleshwaram,0.000
+Bannerghatta Road,Marathahalli,0.001
+Bannerghatta Road,New BEL Road,0.000
+Bannerghatta Road,Old Airport Road,0.001
+Bannerghatta Road,Rajajinagar,0.000
+Bannerghatta Road,Residency Road,0.001
+Bannerghatta Road,Sarjapur Road,0.001
+Bannerghatta Road,Whitefield,0.001
+Basavanagudi,Bellandur,0.000
+Basavanagudi,Brigade Road,0.028
+Basavanagudi,Brookefield,0.001
+Basavanagudi,Church Street,0.022
+Basavanagudi,Electronic City,0.000
+Basavanagudi,Frazer Town,0.001
+Basavanagudi,HSR,0.001
+Basavanagudi,Indiranagar,0.000
+Basavanagudi,JP Nagar,0.145
+Basavanagudi,Jayanagar,0.297
+Basavanagudi,Kalyan Nagar,0.000
+Basavanagudi,Kammanahalli,0.000
+Basavanagudi,Koramangala 4th Block,0.021
+Basavanagudi,Koramangala 5th Block,0.044
+Basavanagudi,Koramangala 6th Block,0.030
+Basavanagudi,Koramangala 7th Block,0.101
+Basavanagudi,Lavelle Road,0.052
+Basavanagudi,MG Road,0.022
+Basavanagudi,Malleshwaram,0.000
+Basavanagudi,Marathahalli,0.001
+Basavanagudi,New BEL Road,0.000
+Basavanagudi,Old Airport Road,0.000
+Basavanagudi,Rajajinagar,0.006
+Basavanagudi,Residency Road,0.043
+Basavanagudi,Sarjapur Road,0.000
+Basavanagudi,Whitefield,0.000
+Bellandur,Brigade Road,0.000
+Bellandur,Brookefield,0.015
+Bellandur,Church Street,0.001
+Bellandur,Electronic City,0.001
+Bellandur,Frazer Town,0.001
+Bellandur,HSR,0.180
+Bellandur,Indiranagar,0.003
+Bellandur,JP Nagar,0.001
+Bellandur,Jayanagar,0.001
+Bellandur,Kalyan Nagar,0.001
+Bellandur,Kammanahalli,0.001
+Bellandur,Koramangala 4th Block,0.031
+Bellandur,Koramangala 5th Block,0.009
+Bellandur,Koramangala 6th Block,0.013
+Bellandur,Koramangala 7th Block,0.002
+Bellandur,Lavelle Road,0.000
+Bellandur,MG Road,0.000
+Bellandur,Malleshwaram,0.000
+Bellandur,Marathahalli,0.071
+Bellandur,New BEL Road,0.000
+Bellandur,Old Airport Road,0.009
+Bellandur,Rajajinagar,0.000
+Bellandur,Residency Road,0.000
+Bellandur,Sarjapur Road,0.699
+Bellandur,Whitefield,0.003
+Brigade Road,Brookefield,0.000
+Brigade Road,Church Street,0.745
+Brigade Road,Electronic City,0.001
+Brigade Road,Frazer Town,0.412
+Brigade Road,HSR,0.001
+Brigade Road,Indiranagar,0.192
+Brigade Road,JP Nagar,0.000
+Brigade Road,Jayanagar,0.013
+Brigade Road,Kalyan Nagar,0.001
+Brigade Road,Kammanahalli,0.008
+Brigade Road,Koramangala 4th Block,0.020
+Brigade Road,Koramangala 5th Block,0.024
+Brigade Road,Koramangala 6th Block,0.034
+Brigade Road,Koramangala 7th Block,0.030
+Brigade Road,Lavelle Road,0.642
+Brigade Road,MG Road,0.746
+Brigade Road,Malleshwaram,0.035
+Brigade Road,Marathahalli,0.000
+Brigade Road,New BEL Road,0.000
+Brigade Road,Old Airport Road,0.071
+Brigade Road,Rajajinagar,0.009
+Brigade Road,Residency Road,0.700
+Brigade Road,Sarjapur Road,0.000
+Brigade Road,Whitefield,0.001
+Brookefield,Church Street,0.001
+Brookefield,Electronic City,0.000
+Brookefield,Frazer Town,0.000
+Brookefield,HSR,0.001
+Brookefield,Indiranagar,0.001
+Brookefield,JP Nagar,0.001
+Brookefield,Jayanagar,0.001
+Brookefield,Kalyan Nagar,0.001
+Brookefield,Kammanahalli,0.001
+Brookefield,Koramangala 4th Block,0.001
+Brookefield,Koramangala 5th Block,0.000
+Brookefield,Koramangala 6th Block,0.000
+Brookefield,Koramangala 7th Block,0.001
+Brookefield,Lavelle Road,0.000
+Brookefield,MG Road,0.000
+Brookefield,Malleshwaram,0.000
+Brookefield,Marathahalli,0.434
+Brookefield,New BEL Road,0.000
+Brookefield,Old Airport Road,0.004
+Brookefield,Rajajinagar,0.000
+Brookefield,Residency Road,0.000
+Brookefield,Sarjapur Road,0.001
+Brookefield,Whitefield,0.386
+Church Street,Electronic City,0.000
+Church Street,Frazer Town,0.445
+Church Street,HSR,0.001
+Church Street,Indiranagar,0.161
+Church Street,JP Nagar,0.000
+Church Street,Jayanagar,0.007
+Church Street,Kalyan Nagar,0.002
+Church Street,Kammanahalli,0.011
+Church Street,Koramangala 4th Block,0.007
+Church Street,Koramangala 5th Block,0.011
+Church Street,Koramangala 6th Block,0.018
+Church Street,Koramangala 7th Block,0.020
+Church Street,Lavelle Road,0.609
+Church Street,MG Road,0.676
+Church Street,Malleshwaram,0.038
+Church Street,Marathahalli,0.001
+Church Street,New BEL Road,0.000
+Church Street,Old Airport Road,0.049
+Church Street,Rajajinagar,0.009
+Church Street,Residency Road,0.636
+Church Street,Sarjapur Road,0.000
+Church Street,Whitefield,0.001
+Electronic City,Frazer Town,0.000
+Electronic City,HSR,0.009
+Electronic City,Indiranagar,0.001
+Electronic City,JP Nagar,0.001
+Electronic City,Jayanagar,0.001
+Electronic City,Kalyan Nagar,0.000
+Electronic City,Kammanahalli,0.000
+Electronic City,Koramangala 4th Block,0.002
+Electronic City,Koramangala 5th Block,0.001
+Electronic City,Koramangala 6th Block,0.002
+Electronic City,Koramangala 7th Block,0.001
+Electronic City,Lavelle Road,0.000
+Electronic City,MG Road,0.000
+Electronic City,Malleshwaram,0.000
+Electronic City,Marathahalli,0.000
+Electronic City,New BEL Road,0.000
+Electronic City,Old Airport Road,0.001
+Electronic City,Rajajinagar,0.000
+Electronic City,Residency Road,0.001
+Electronic City,Sarjapur Road,0.002
+Electronic City,Whitefield,0.000
+Frazer Town,HSR,0.001
+Frazer Town,Indiranagar,0.176
+Frazer Town,JP Nagar,0.000
+Frazer Town,Jayanagar,0.000
+Frazer Town,Kalyan Nagar,0.075
+Frazer Town,Kammanahalli,0.104
+Frazer Town,Koramangala 4th Block,0.001
+Frazer Town,Koramangala 5th Block,0.001
+Frazer Town,Koramangala 6th Block,0.002
+Frazer Town,Koramangala 7th Block,0.003
+Frazer Town,Lavelle Road,0.332
+Frazer Town,MG Road,0.469
+Frazer Town,Malleshwaram,0.036
+Frazer Town,Marathahalli,0.000
+Frazer Town,New BEL Road,0.001
+Frazer Town,Old Airport Road,0.061
+Frazer Town,Rajajinagar,0.002
+Frazer Town,Residency Road,0.332
+Frazer Town,Sarjapur Road,0.000
+Frazer Town,Whitefield,0.000
+HSR,Indiranagar,0.002
+HSR,JP Nagar,0.007
+HSR,Jayanagar,0.008
+HSR,Kalyan Nagar,0.000
+HSR,Kammanahalli,0.000
+HSR,Koramangala 4th Block,0.238
+HSR,Koramangala 5th Block,0.153
+HSR,Koramangala 6th Block,0.149
+HSR,Koramangala 7th Block,0.088
+HSR,Lavelle Road,0.000
+HSR,MG Road,0.001
+HSR,Malleshwaram,0.000
+HSR,Marathahalli,0.001
+HSR,New BEL Road,0.000
+HSR,Old Airport Road,0.009
+HSR,Rajajinagar,0.000
+HSR,Residency Road,0.001
+HSR,Sarjapur Road,0.172
+HSR,Whitefield,0.001
+Indiranagar,JP Nagar,0.001
+Indiranagar,Jayanagar,0.001
+Indiranagar,Kalyan Nagar,0.007
+Indiranagar,Kammanahalli,0.011
+Indiranagar,Koramangala 4th Block,0.036
+Indiranagar,Koramangala 5th Block,0.023
+Indiranagar,Koramangala 6th Block,0.052
+Indiranagar,Koramangala 7th Block,0.016
+Indiranagar,Lavelle Road,0.107
+Indiranagar,MG Road,0.248
+Indiranagar,Malleshwaram,0.000
+Indiranagar,Marathahalli,0.001
+Indiranagar,New BEL Road,0.000
+Indiranagar,Old Airport Road,0.604
+Indiranagar,Rajajinagar,0.000
+Indiranagar,Residency Road,0.119
+Indiranagar,Sarjapur Road,0.001
+Indiranagar,Whitefield,0.001
+JP Nagar,Jayanagar,0.392
+JP Nagar,Kalyan Nagar,0.000
+JP Nagar,Kammanahalli,0.000
+JP Nagar,Koramangala 4th Block,0.069
+JP Nagar,Koramangala 5th Block,0.115
+JP Nagar,Koramangala 6th Block,0.070
+JP Nagar,Koramangala 7th Block,0.163
+JP Nagar,Lavelle Road,0.000
+JP Nagar,MG Road,0.000
+JP Nagar,Malleshwaram,0.000
+JP Nagar,Marathahalli,0.001
+JP Nagar,New BEL Road,0.000
+JP Nagar,Old Airport Road,0.001
+JP Nagar,Rajajinagar,0.001
+JP Nagar,Residency Road,0.000
+JP Nagar,Sarjapur Road,0.001
+JP Nagar,Whitefield,0.001
+Jayanagar,Kalyan Nagar,0.000
+Jayanagar,Kammanahalli,0.000
+Jayanagar,Koramangala 4th Block,0.220
+Jayanagar,Koramangala 5th Block,0.305
+Jayanagar,Koramangala 6th Block,0.247
+Jayanagar,Koramangala 7th Block,0.385
+Jayanagar,Lavelle Road,0.016
+Jayanagar,MG Road,0.008
+Jayanagar,Malleshwaram,0.000
+Jayanagar,Marathahalli,0.001
+Jayanagar,New BEL Road,0.000
+Jayanagar,Old Airport Road,0.002
+Jayanagar,Rajajinagar,0.001
+Jayanagar,Residency Road,0.019
+Jayanagar,Sarjapur Road,0.001
+Jayanagar,Whitefield,0.000
+Kalyan Nagar,Kammanahalli,0.819
+Kalyan Nagar,Koramangala 4th Block,0.000
+Kalyan Nagar,Koramangala 5th Block,0.000
+Kalyan Nagar,Koramangala 6th Block,0.000
+Kalyan Nagar,Koramangala 7th Block,0.000
+Kalyan Nagar,Lavelle Road,0.001
+Kalyan Nagar,MG Road,0.002
+Kalyan Nagar,Malleshwaram,0.000
+Kalyan Nagar,Marathahalli,0.001
+Kalyan Nagar,New BEL Road,0.001
+Kalyan Nagar,Old Airport Road,0.000
+Kalyan Nagar,Rajajinagar,0.000
+Kalyan Nagar,Residency Road,0.001
+Kalyan Nagar,Sarjapur Road,0.000
+Kalyan Nagar,Whitefield,0.001
+Kammanahalli,Koramangala 4th Block,0.000
+Kammanahalli,Koramangala 5th Block,0.000
+Kammanahalli,Koramangala 6th Block,0.000
+Kammanahalli,Koramangala 7th Block,0.000
+Kammanahalli,Lavelle Road,0.002
+Kammanahalli,MG Road,0.012
+Kammanahalli,Malleshwaram,0.001
+Kammanahalli,Marathahalli,0.001
+Kammanahalli,New BEL Road,0.001
+Kammanahalli,Old Airport Road,0.001
+Kammanahalli,Rajajinagar,0.001
+Kammanahalli,Residency Road,0.002
+Kammanahalli,Sarjapur Road,0.000
+Kammanahalli,Whitefield,0.001
+Koramangala 4th Block,Koramangala 5th Block,0.725
+Koramangala 4th Block,Koramangala 6th Block,0.756
+Koramangala 4th Block,Koramangala 7th Block,0.565
+Koramangala 4th Block,Lavelle Road,0.006
+Koramangala 4th Block,MG Road,0.014
+Koramangala 4th Block,Malleshwaram,0.000
+Koramangala 4th Block,Marathahalli,0.001
+Koramangala 4th Block,New BEL Road,0.000
+Koramangala 4th Block,Old Airport Road,0.045
+Koramangala 4th Block,Rajajinagar,0.000
+Koramangala 4th Block,Residency Road,0.012
+Koramangala 4th Block,Sarjapur Road,0.016
+Koramangala 4th Block,Whitefield,0.001
+Koramangala 5th Block,Koramangala 6th Block,0.755
+Koramangala 5th Block,Koramangala 7th Block,0.751
+Koramangala 5th Block,Lavelle Road,0.012
+Koramangala 5th Block,MG Road,0.018
+Koramangala 5th Block,Malleshwaram,0.000
+Koramangala 5th Block,Marathahalli,0.001
+Koramangala 5th Block,New BEL Road,0.000
+Koramangala 5th Block,Old Airport Road,0.029
+Koramangala 5th Block,Rajajinagar,0.000
+Koramangala 5th Block,Residency Road,0.019
+Koramangala 5th Block,Sarjapur Road,0.003
+Koramangala 5th Block,Whitefield,0.001
+Koramangala 6th Block,Koramangala 7th Block,0.660
+Koramangala 6th Block,Lavelle Road,0.017
+Koramangala 6th Block,MG Road,0.029
+Koramangala 6th Block,Malleshwaram,0.000
+Koramangala 6th Block,Marathahalli,0.001
+Koramangala 6th Block,New BEL Road,0.000
+Koramangala 6th Block,Old Airport Road,0.061
+Koramangala 6th Block,Rajajinagar,0.000
+Koramangala 6th Block,Residency Road,0.024
+Koramangala 6th Block,Sarjapur Road,0.003
+Koramangala 6th Block,Whitefield,0.000
+Koramangala 7th Block,Lavelle Road,0.024
+Koramangala 7th Block,MG Road,0.024
+Koramangala 7th Block,Malleshwaram,0.000
+Koramangala 7th Block,Marathahalli,0.001
+Koramangala 7th Block,New BEL Road,0.000
+Koramangala 7th Block,Old Airport Road,0.019
+Koramangala 7th Block,Rajajinagar,0.000
+Koramangala 7th Block,Residency Road,0.031
+Koramangala 7th Block,Sarjapur Road,0.002
+Koramangala 7th Block,Whitefield,0.000
+Lavelle Road,MG Road,0.531
+Lavelle Road,Malleshwaram,0.052
+Lavelle Road,Marathahalli,0.000
+Lavelle Road,New BEL Road,0.000
+Lavelle Road,Old Airport Road,0.005
+Lavelle Road,Rajajinagar,0.025
+Lavelle Road,Residency Road,0.804
+Lavelle Road,Sarjapur Road,0.000
+Lavelle Road,Whitefield,0.001
+MG Road,Malleshwaram,0.032
+MG Road,Marathahalli,0.000
+MG Road,New BEL Road,0.000
+MG Road,Old Airport Road,0.111
+MG Road,Rajajinagar,0.005
+MG Road,Residency Road,0.580
+MG Road,Sarjapur Road,0.000
+MG Road,Whitefield,0.001
+Malleshwaram,Marathahalli,0.000
+Malleshwaram,New BEL Road,0.162
+Malleshwaram,Old Airport Road,0.000
+Malleshwaram,Rajajinagar,0.385
+Malleshwaram,Residency Road,0.040
+Malleshwaram,Sarjapur Road,0.000
+Malleshwaram,Whitefield,0.000
+Marathahalli,New BEL Road,0.000
+Marathahalli,Old Airport Road,0.032
+Marathahalli,Rajajinagar,0.000
+Marathahalli,Residency Road,0.000
+Marathahalli,Sarjapur Road,0.034
+Marathahalli,Whitefield,0.119
+New BEL Road,Old Airport Road,0.000
+New BEL Road,Rajajinagar,0.001
+New BEL Road,Residency Road,0.000
+New BEL Road,Sarjapur Road,0.000
+New BEL Road,Whitefield,0.000
+Old Airport Road,Rajajinagar,0.000
+Old Airport Road,Residency Road,0.014
+Old Airport Road,Sarjapur Road,0.004
+Old Airport Road,Whitefield,0.002
+Rajajinagar,Residency Road,0.013
+Rajajinagar,Sarjapur Road,0.000
+Rajajinagar,Whitefield,0.000
+Residency Road,Sarjapur Road,0.000
+Residency Road,Whitefield,0.001
+Sarjapur Road,Whitefield,0.002

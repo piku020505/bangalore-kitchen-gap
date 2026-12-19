@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Where to open one delivery kitchen in Bangalore</title>
+<style>
+  :root {
+    color-scheme: light;
+    --paper: #faf8f3; --card: #ffffff; --ink: #191919; --ink2: #5f5f5f; --rule: #e4e0d6;
+    --grid: #ece9e1; --muted: #b8b8b8; --hi: #257de0; --hi-soft: #e6f0fc; --track: #efece5;
+    --seq-0: #eaf3fe; --seq-1: #9dc8f7; --seq-2: #338ced; --seq-3: #1757ac; --seq-4: #0e3d7e;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+      --paper: #161616; --card: #1f1f1f; --ink: #efefef; --ink2: #a3a3a3; --rule: #333;
+      --grid: #2c2c2c; --muted: #6b6b6b; --hi: #338ced; --hi-soft: #1c2c40; --track: #2a2a2a;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink);
+         font: 16px/1.6 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 48px 24px 80px; }
+  .kicker { font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink2); }
+  h1 { font-family: Georgia, "Times New Roman", serif; font-weight: 600; font-size: 40px; line-height: 1.15;
+       margin: 10px 0 16px; max-width: 780px; }
+  h2 { font-family: Georgia, serif; font-weight: 600; font-size: 26px; margin: 56px 0 6px; }
+  .lede { font-size: 19px; color: var(--ink); max-width: 760px; }
+  .lede b { background: linear-gradient(transparent 62%, var(--hi-soft) 62%); }
+  .sub { color: var(--ink2); max-width: 760px; margin: 0 0 18px; }
+  .tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--rule);
+           border: 1px solid var(--rule); margin: 32px 0 8px; }
+  .tile { background: var(--card); padding: 18px 18px 16px; }
+  .tile .n { font-family: Georgia, serif; font-size: 34px; line-height: 1.1; }
+  .tile .l { font-size: 13.5px; color: var(--ink2); margin-top: 6px; }
+  .card { background: var(--card); border: 1px solid var(--rule); padding: 20px 20px 12px; position: relative; }
+  svg text { font-family: inherit; }
+  .controls { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 14px; }
+  .chip { border: 1px solid var(--rule); background: var(--card); color: var(--ink); border-radius: 999px;
+          padding: 5px 12px; font-size: 13.5px; cursor: pointer; }
+  .chip[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+  .chip.gap::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%;
+          background: var(--hi); margin-right: 6px; vertical-align: 1px; }
+  select { font: inherit; font-size: 14px; padding: 5px 8px; border: 1px solid var(--rule); background: var(--card); color: var(--ink); border-radius: 6px; }
+  .tip { position: absolute; pointer-events: none; background: var(--ink); color: var(--paper); font-size: 13px;
+         line-height: 1.45; padding: 8px 10px; border-radius: 6px; opacity: 0; transition: opacity .08s; max-width: 260px; z-index: 5; }
+  .rowlab { font-size: 13.5px; fill: var(--ink); }
+  .note { font-size: 13px; color: var(--ink2); margin: 10px 0 0; }
+  table { border-collapse: collapse; width: 100%; font-size: 14.5px; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--rule); }
+  th { font-weight: 600; color: var(--ink2); font-size: 13px; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .bar { display: inline-block; height: 8px; background: var(--hi); border-radius: 0 4px 4px 0; vertical-align: middle; margin-left: 8px; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  ol li, ul li { margin: 6px 0; }
+  a { color: var(--hi); }
+  footer { margin-top: 64px; padding-top: 18px; border-top: 1px solid var(--rule); font-size: 13.5px; color: var(--ink2); }
+  details summary { cursor: pointer; color: var(--ink2); font-size: 14px; margin-top: 10px; }
+  @media (max-width: 720px) { .tiles { grid-template-columns: 1fr 1fr; } .two { grid-template-columns: 1fr; } h1 { font-size: 30px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="kicker">Founder's office case · Zomato Bangalore listings</div>
+  <h1>If we open one delivery-only kitchen in Bangalore, where should it be and what should it sell?</h1>
+  <p class="lede">Answer: <b>Kalyan Nagar + Kammanahalli, running two brands from one kitchen, Kerala meals and rolls.</b>
+    Both cuisines get more attention than similar outlets across the city, and in this catchment almost nobody does them well.</p>
+
+  <div class="tiles" id="tiles"></div>
+  <p class="note">The listings are a snapshot from around 2019. Treat the answer as a hypothesis to recheck on current data. The method carries over unchanged.</p>
+
+  <h2>1. Which cuisines are wanted but badly served?</h2>
+  <p class="sub">Each dot is one of the 30 most common cuisines. Across: how many more ratings outlets serving it collect than outlets in the same neighbourhood, price band and format. Up: the share of those outlets rated 4.0 or higher. The shaded corner is where demand is high and quality is low. Hover a dot for details.</p>
+  <div class="card" id="scatterCard"><svg id="scatter" width="100%" viewBox="0 0 920 480" role="img" aria-label="Scatter of cuisines: extra ratings versus share rated 4.0 or higher"></svg><div class="tip" id="tip1"></div></div>
+  <details><summary>Show as a table</summary><div id="cuisineTable"></div></details>
+
+  <h2>2. Where is the gap widest?</h2>
+  <p class="sub">Pick a cuisine. Each bar is a catchment (Zomato listing areas that share 60% or more of their delivery outlets are merged). Bar length: ratings collected per good option, so longer means more people ordering from places that don't rate well. Only catchments with at least 10 outlets for the cuisine are shown.</p>
+  <div class="controls" id="chips"></div>
+  <div class="card" id="barsCard"><svg id="bars" width="100%" viewBox="0 0 920 520" role="img" aria-label="Catchments ranked by ratings per good option"></svg><div class="tip" id="tip2"></div></div>
+
+  <h2>3. What unhappy customers complain about</h2>
+  <p class="sub">Reviews rated 2.5 or lower, tagged with simple keyword themes. One review can carry several themes. Read these as a ranking, not exact figures.</p>
+  <div class="two" id="themes"></div>
+
+  <h2>What I'd do next</h2>
+  <ol>
+    <li><b>Refresh the data.</b> Re-run the same script on current listings for these areas. If good Kerala options have opened in Kalyan Nagar since, the case gets weaker.</li>
+    <li><b>Pilot without a lease.</b> Launch both brands as virtual brands from a partner kitchen that already delivers here. Agree the bar for success first: the rating after 100 ratings, the repeat rate, and weekly orders compared with the incumbents.</li>
+    <li><b>Win on taste first.</b> Taste is the top complaint for both cuisines, so blind-test the menu against the best-rated local options before launch.</li>
+  </ol>
+  <h2>Limits</h2>
+  <ul>
+    <li>Ratings measure engagement, not orders, and older outlets have had longer to collect them. The model controls for area, price and format, but not for age.</li>
+    <li>The data has no rent, cost or margin figures, so this says nothing about payback.</li>
+    <li>Delivery-only outlets rate well (15% are 4.0+, against 11% of quick-service places) but collect few ratings (a median of 7 against 18), so getting noticed is the real early risk.</li>
+  </ul>
+
+  <footer>
+    Data: Zomato Bangalore restaurants (Kaggle, absin7/zomato-bangalore-dataset), 51,717 rows. Code, memo and every table: <a href="https://github.com/piku020505/bangalore-kitchen-gap">github.com/piku020505/bangalore-kitchen-gap</a>. By Pravin Kumar Mahato.
+  </footer>
+</div>
+<script>
+const DATA = /*DATA*/null;
+const GAP = DATA.summary.gap_cuisines;
+const fmt = n => Math.round(n).toLocaleString("en-IN");
+const NS = "http://www.w3.org/2000/svg";
+function el(tag, attrs, parent) { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; }
+function text(parent, x, y, str, attrs = {}) { const t = el("text", Object.assign({ x, y }, attrs), parent); t.textContent = str; return t; }
+function cssv(name) { return getComputedStyle(document.documentElement).getPropertyValue(name).trim(); }
+function showTip(tip, card, evt, lines) {
+  tip.replaceChildren();
+  lines.forEach((l, i) => { const d = document.createElement("div"); d.textContent = l; if (i === 0) d.style.fontWeight = "600"; tip.appendChild(d); });
+  const r = card.getBoundingClientRect();
+  let x = evt.clientX - r.left + 14, y = evt.clientY - r.top + 14;
+  if (x + 270 > r.width) x = evt.clientX - r.left - 270;
+  tip.style.left = x + "px"; tip.style.top = y + "px"; tip.style.opacity = 1;
+}
+
+// tiles
+(function () {
+  const kk = DATA.cells.filter(c => c.catchment === "Kalyan Nagar + Kammanahalli");
+  const ker = kk.find(c => c.cuisine === "Kerala"), rol = kk.find(c => c.cuisine === "Rolls");
+  const tiles = [
+    [fmt(DATA.summary.delivery_outlets), "outlets on Zomato delivery, across 30 listing areas"],
+    [`${ker.good} of ${ker.outlets}`, "Kerala outlets delivering to Kalyan Nagar + Kammanahalli rated 4.0+"],
+    [`${rol.good} of ${rol.outlets}`, "roll outlets delivering there rated 4.0+"],
+    [fmt(ker.votes + rol.votes), "ratings those 62 outlets have collected, so the demand is real"],
+  ];
+  const box = document.getElementById("tiles");
+  tiles.forEach(([n, l]) => { const d = document.createElement("div"); d.className = "tile";
+    const a = document.createElement("div"); a.className = "n"; a.textContent = n;
+    const b = document.createElement("div"); b.className = "l"; b.textContent = l; d.append(a, b); box.appendChild(d); });
+})();
+
+// scatter
+(function () {
+  const svg = document.getElementById("scatter"), card = document.getElementById("scatterCard"), tip = document.getElementById("tip1");
+  const W = 920, H = 480, m = { l: 56, r: 20, t: 16, b: 50 };
+  const x = v => m.l + (v + 30) / 230 * (W - m.l - m.r), y = v => H - m.b - v / 65 * (H - m.t - m.b);
+  el("rect", { x: x(40), y: y(30), width: x(200) - x(40), height: y(0) - y(30), fill: cssv("--hi-soft") }, svg);
+  for (let v = 0; v <= 200; v += 50) { el("line", { x1: x(v), x2: x(v), y1: y(0), y2: y(65), stroke: cssv("--grid") }, svg); text(svg, x(v), H - m.b + 20, (v > 0 ? "+" : "") + v + "%", { "text-anchor": "middle", "font-size": 12, fill: cssv("--ink2") }); }
+  for (let v = 0; v <= 60; v += 10) { el("line", { x1: x(-30), x2: x(200), y1: y(v), y2: y(v), stroke: cssv("--grid") }, svg); text(svg, m.l - 8, y(v) + 4, v + "%", { "text-anchor": "end", "font-size": 12, fill: cssv("--ink2") }); }
+  el("line", { x1: x(40), x2: x(40), y1: y(0), y2: y(65), stroke: cssv("--muted"), "stroke-dasharray": "4 4" }, svg);
+  el("line", { x1: x(-30), x2: x(200), y1: y(30), y2: y(30), stroke: cssv("--muted"), "stroke-dasharray": "4 4" }, svg);
+  text(svg, x(197), y(2), "People want it, few do it well", { "text-anchor": "end", "font-size": 13, "font-weight": 600, fill: cssv("--hi") });
+  text(svg, (m.l + W - m.r) / 2, H - 8, "Extra ratings vs similar outlets", { "text-anchor": "middle", "font-size": 12.5, fill: cssv("--ink2") });
+  const yl = text(svg, 14, (H - m.b + m.t) / 2, "Rated 4.0 or higher", { "text-anchor": "middle", "font-size": 12.5, fill: cssv("--ink2"), transform: `rotate(-90 14 ${(H - m.b + m.t) / 2})` });
+  const label = { "Street Food": [-10, -10, "end"], "Momos": [10, -6, "start"], "Rolls": [10, 4, "start"], "Kerala": [10, 14, "start"], "American": [-10, 4, "end"], "Pizza": [10, 4, "start"], "Italian": [10, 4, "start"], "Cafe": [10, 4, "start"], "Biryani": [0, 20, "middle"] };
+  const pts = DATA.cuisines.slice().sort((a, b) => GAP.includes(a.cuisine) - GAP.includes(b.cuisine));
+  pts.forEach(c => {
+    const isGap = GAP.includes(c.cuisine), cx = x(c.demand_uplift_pct), cy = y(c.good_share_pct);
+    el("circle", { cx, cy, r: isGap ? 7 : 5.5, fill: isGap ? cssv("--hi") : cssv("--muted"), stroke: cssv("--card"), "stroke-width": 2 }, svg);
+    if (label[c.cuisine]) { const [dx, dy, a] = label[c.cuisine]; text(svg, cx + dx, cy + dy, c.cuisine, { "text-anchor": a, "font-size": 13, "font-weight": isGap ? 600 : 400, fill: isGap ? cssv("--ink") : cssv("--ink2") }); }
+    const hit = el("circle", { cx, cy, r: 14, fill: "transparent", style: "cursor:pointer" }, svg);
+    hit.addEventListener("mousemove", e => showTip(tip, card, e, [c.cuisine,
+      `${c.demand_uplift_pct >= 0 ? "+" : ""}${Math.round(c.demand_uplift_pct)}% ratings vs similar outlets (95% range ${Math.round(c.uplift_low_pct)}% to ${Math.round(c.uplift_high_pct)}%)`,
+      `Without chains: ${c.uplift_no_chains_pct >= 0 ? "+" : ""}${Math.round(c.uplift_no_chains_pct)}%`,
+      `${Math.round(c.good_share_pct)}% of ${c.rated_outlets} rated outlets are 4.0+`,
+      `Typical cost for two: ₹${fmt(c.median_cost_for_two)}`]));
+    hit.addEventListener("mouseleave", () => tip.style.opacity = 0);
+  });
+  // table view
+  const t = document.createElement("table");
+  t.innerHTML = "<thead><tr><th>Cuisine</th><th class='num'>Outlets</th><th class='num'>Extra ratings</th><th class='num'>Without chains</th><th class='num'>Rated 4.0+</th></tr></thead>";
+  const tb = document.createElement("tbody");
+  DATA.cuisines.forEach(c => { const tr = document.createElement("tr");
+    [c.cuisine, fmt(c.outlets), Math.round(c.demand_uplift_pct) + "%", Math.round(c.uplift_no_chains_pct) + "%", Math.round(c.good_share_pct) + "%"].forEach((v, i) => { const td = document.createElement("td"); td.textContent = v; if (i) td.className = "num"; tr.appendChild(td); });
+    tb.appendChild(tr); });
+  t.appendChild(tb); document.getElementById("cuisineTable").appendChild(t);
+})();
+
+// catchment bars
+(function () {
+  const svg = document.getElementById("bars"), card = document.getElementById("barsCard"), tip = document.getElementById("tip2");
+  const chips = document.getElementById("chips");
+  const order = GAP.concat(["Biryani", "North Indian", "Chinese", "South Indian", "Pizza"]);
+  let current = "Kerala";
+  order.forEach(c => { const b = document.createElement("button"); b.className = "chip" + (GAP.includes(c) ? " gap" : ""); b.textContent = c; b.setAttribute("aria-pressed", c === current);
+    b.addEventListener("click", () => { current = c; [...chips.children].forEach(x => x.setAttribute("aria-pressed", x.textContent === c)); draw(); }); chips.appendChild(b); });
+  const sel = document.createElement("select");
+  const o0 = document.createElement("option"); o0.textContent = "Other cuisines…"; o0.value = ""; sel.appendChild(o0);
+  DATA.cuisines.map(c => c.cuisine).filter(c => !order.includes(c)).sort().forEach(c => { const o = document.createElement("option"); o.value = c; o.textContent = c; sel.appendChild(o); });
+  sel.addEventListener("change", () => { if (!sel.value) return; current = sel.value; [...chips.children].forEach(x => x.setAttribute && x.setAttribute("aria-pressed", false)); draw(); });
+  chips.appendChild(sel);
+  function draw() {
+    svg.replaceChildren();
+    const rows = DATA.cells.filter(c => c.cuisine === current && c.outlets >= 10).sort((a, b) => b.votes_per_good_option - a.votes_per_good_option);
+    const W = 920, L = 250, R = 150, rh = 25, H = Math.max(120, rows.length * rh + 40);
+    svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+    const max = Math.max(...rows.map(r => r.votes_per_good_option), 1);
+    const xs = v => L + v / max * (W - L - R);
+    text(svg, L, 14, "Ratings per good option →", { "font-size": 12, fill: cssv("--ink2") });
+    text(svg, W - 4, 14, "Rated 4.0+ / outlets", { "font-size": 12, fill: cssv("--ink2"), "text-anchor": "end" });
+    rows.forEach((r, i) => {
+      const y = 30 + i * rh, top = i === 0;
+      text(svg, L - 10, y + 13, r.catchment, { "text-anchor": "end", class: "rowlab", "font-weight": r.catchment === "Kalyan Nagar + Kammanahalli" ? 600 : 400 });
+      el("rect", { x: L, y: y + 3, width: W - L - R, height: 14, fill: cssv("--track"), rx: 2 }, svg);
+      const w = Math.max(2, xs(r.votes_per_good_option) - L);
+      el("path", { d: `M${L},${y + 3}h${w - 4}a4,4 0 0 1 4,4v6a4,4 0 0 1 -4,4h-${w - 4}z`, fill: top ? cssv("--seq-4") : cssv("--hi") }, svg);
+      text(svg, W - 4, y + 13, `${r.good} of ${r.outlets}`, { "text-anchor": "end", "font-size": 13, fill: r.good === 0 ? cssv("--ink") : cssv("--ink2"), "font-weight": r.good === 0 ? 600 : 400 });
+      const hit = el("rect", { x: 0, y, width: W, height: rh, fill: "transparent" }, svg);
+      hit.addEventListener("mousemove", e => showTip(tip, card, e, [`${r.catchment} · ${current}`, `${r.outlets} outlets deliver here, ${r.good} rated 4.0+`, `${fmt(r.votes)} ratings collected between them`, `${fmt(r.votes_per_good_option)} ratings per good option`, `Typical cost for two: ₹${fmt(r.median_cost)}`]));
+      hit.addEventListener("mouseleave", () => tip.style.opacity = 0);
+    });
+    if (!rows.length) text(svg, L, 60, "No catchment has 10 or more outlets for this cuisine.", { "font-size": 14, fill: cssv("--ink2") });
+  }
+  draw();
+})();
+
+// complaint themes
+(function () {
+  const box = document.getElementById("themes");
+  ["Kerala", "Rolls"].forEach(c => {
+    const rows = DATA.themes.filter(t => t.cuisine === c);
+    const d = document.createElement("div"); d.className = "card";
+    const h = document.createElement("div"); h.style.cssText = "font-weight:600;margin-bottom:6px"; h.textContent = `${c}: ${fmt(rows[0].negative_reviews)} negative reviews`;
+    const t = document.createElement("table"); const tb = document.createElement("tbody");
+    rows.forEach(r => { const tr = document.createElement("tr"); const a = document.createElement("td"); a.textContent = r.theme;
+      const b = document.createElement("td"); b.className = "num"; b.textContent = Math.round(r.share_pct) + "%";
+      const bar = document.createElement("span"); bar.className = "bar"; bar.style.width = (r.share_pct * 2.2) + "px"; b.appendChild(bar);
+      tr.append(a, b); tb.appendChild(tr); });
+    t.appendChild(tb); d.append(h, t); box.appendChild(d);
+  });
+})();
+</script>
+</body>
+</html>

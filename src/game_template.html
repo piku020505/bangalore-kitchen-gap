@@ -262,6 +262,7 @@ import { EffectComposer } from "three/addons/postprocessing/EffectComposer.js";
 import { RenderPass } from "three/addons/postprocessing/RenderPass.js";
 import { UnrealBloomPass } from "three/addons/postprocessing/UnrealBloomPass.js";
 import { OutputPass } from "three/addons/postprocessing/OutputPass.js";
+import { RoomEnvironment } from "three/addons/environments/RoomEnvironment.js";
 
 const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const $ = (id) => document.getElementById(id);
@@ -316,12 +317,17 @@ if (gl) {
   if (matchMedia("(pointer: coarse)").matches) renderer.domElement.style.touchAction = "pan-y";
   composer = new EffectComposer(renderer);
   composer.addPass(new RenderPass(scene, camera));
-  bloom = new UnrealBloomPass(new THREE.Vector2(1, 1), 0.7, 0.5, 0.35);
+  bloom = new UnrealBloomPass(new THREE.Vector2(1, 1), 0.75, 0.5, 0.38);
+  renderer.toneMappingExposure = 1.0;
+  const pm = new THREE.PMREMGenerator(renderer); scene.environment = pm.fromScene(new RoomEnvironment(), 0.04).texture; scene.environmentIntensity = 0.12;
   composer.addPass(bloom); composer.addPass(new OutputPass());
 }
 
 scene.add(new THREE.HemisphereLight(0x6b5cff, 0x0a0816, 0.9));
-const key = new THREE.DirectionalLight(0xffe2c4, 1.4); key.position.set(60, 120, 40); scene.add(key);
+const key = new THREE.DirectionalLight(0xffe2c4, 0.55); key.position.set(60, 120, 40); scene.add(key);
+const rim = new THREE.DirectionalLight(0xff3d9a, 1.6); rim.position.set(-80, 50, -110); scene.add(rim);
+const core = new THREE.PointLight(0xff9a3c, 60, 140, 1.2); core.position.set(0, 30, 0); scene.add(core);
+
 
 // ground: glowing grid disc
 const groundMat = new THREE.ShaderMaterial({ transparent: true, depthWrite: false, uniforms: { t: { value: 0 } },
@@ -365,6 +371,11 @@ flameGeo.scale(1, 2, 1); const diyaFlames = [];
 const hexGeo = new THREE.CylinderGeometry(2.6, 2.6, 1, 6, 1); hexGeo.translate(0, 0.5, 0);
 const capGeo = new THREE.CylinderGeometry(2.95, 2.95, 0.25, 6, 1);
 const COOL = new THREE.Color(0x2de2c5), HOT = new THREE.Color(0xff3d7f), GOLD = new THREE.Color(0xffd84a);
+const winCanvas = (() => { const c = document.createElement("canvas"); c.width = 64; c.height = 32; const x = c.getContext("2d");
+  x.fillStyle = "#6a6a6a"; x.fillRect(0, 0, 64, 32); for (let i = 0; i < 8; i++) { const on = Math.random(); x.fillStyle = on > .25 ? "#ffffff" : "#9a9a9a"; x.fillRect(i * 8 + 2, 9, 4, 13); }
+  x.fillStyle = "#151515"; x.fillRect(0, 0, 64, 3); return c; })();
+const edgeGeo = new THREE.EdgesGeometry(hexGeo, 20);
+const haloGeo = new THREE.RingGeometry(4.6, 5.4, 6, 1); haloGeo.rotateX(-Math.PI / 2);
 areas.forEach((a) => {
   const [lat, lon] = POS[a];
   const g = new THREE.Group(); g.position.set((lon - LON0) * K, 0, -(lat - LAT0) * K); scene.add(g);
@@ -372,20 +383,25 @@ areas.forEach((a) => {
   pad.rotation.x = -Math.PI / 2; pad.position.y = .06; g.add(pad);
   const diya = new THREE.Mesh(diyaGeo, diyaMat); diya.position.set(4.6, .3, 0); g.add(diya);
   const flame = new THREE.Mesh(flameGeo, flameMat); flame.position.set(4.6, 1.6, 0); g.add(flame); diyaFlames.push(flame);
-  const body = new THREE.Mesh(hexGeo, new THREE.MeshStandardMaterial({ color: 0x120e22, emissive: COOL.clone(), emissiveIntensity: .9, roughness: .5, metalness: .1 }));
+  const wt = new THREE.CanvasTexture(winCanvas); wt.wrapS = wt.wrapT = THREE.RepeatWrapping; wt.offset.y = Math.random();
+  const body = new THREE.Mesh(hexGeo, new THREE.MeshPhysicalMaterial({ color: 0x05040c, emissive: COOL.clone(), emissiveMap: wt, emissiveIntensity: 1.9, roughness: .22, metalness: .3, clearcoat: 1, clearcoatRoughness: .08 }));
+  const edges = new THREE.LineSegments(edgeGeo, new THREE.LineBasicMaterial({ color: COOL.clone(), transparent: true, opacity: .95, toneMapped: false })); edges.scale.set(1.012, .01, 1.012);
+  const halo = new THREE.Mesh(haloGeo, new THREE.MeshBasicMaterial({ color: HOT, transparent: true, opacity: 0, depthWrite: false, blending: THREE.AdditiveBlending, toneMapped: false })); halo.position.y = .1;
   const base = new THREE.Mesh(hexGeo, new THREE.MeshStandardMaterial({ color: 0x3a2a00, emissive: GOLD, emissiveIntensity: 1.1, roughness: .3 }));
-  const cap = new THREE.Mesh(capGeo, new THREE.MeshBasicMaterial({ color: 0xffffff }));
-  body.scale.y = base.scale.y = 0.01; g.add(body, base, cap);
+  const cap = new THREE.Mesh(capGeo, new THREE.MeshBasicMaterial({ color: 0xffffff, toneMapped: false }));
+  body.scale.y = base.scale.y = 0.01; g.add(body, base, cap, edges, halo);
   const div = el("div", "lbl"); const nm = el("span", null, SHORT(a), div); div.appendChild(document.createTextNode(" ")); const val = el("b", null, "", div);
   const lab = new CSS2DObject(div); g.add(lab);
   body.userData.area = base.userData.area = cap.userData.area = a;
-  towers[a] = { g, body, base, cap, lab, div, val, h: 0.01, gh: 0.01, th: 0.01, tg: 0.01, heat: 0 };
+  towers[a] = { g, body, base, cap, edges, halo, wt, lab, div, val, h: 0.01, gh: 0.01, th: 0.01, tg: 0.01, heat: 0, h0: 0.01, g0: 0.01, t0: 0, flash: 0, ph: Math.random() * 6 };
 });
 
 // ---- particles ("orders") rising from towers
 const PN = 1400, pPos = new Float32Array(PN * 3), pVel = new Float32Array(PN), pCol = new Float32Array(PN * 3);
 const pGeo = new THREE.BufferGeometry(); pGeo.setAttribute("position", new THREE.BufferAttribute(pPos, 3)); pGeo.setAttribute("color", new THREE.BufferAttribute(pCol, 3));
-const pMat = new THREE.PointsMaterial({ size: 0.7, vertexColors: true, transparent: true, opacity: .9, depthWrite: false, blending: THREE.AdditiveBlending });
+const dotTex = (() => { const c = document.createElement("canvas"); c.width = c.height = 64; const x = c.getContext("2d"); const g = x.createRadialGradient(32, 32, 0, 32, 32, 32);
+  g.addColorStop(0, "rgba(255,255,255,1)"); g.addColorStop(.25, "rgba(255,255,255,.75)"); g.addColorStop(1, "rgba(255,255,255,0)"); x.fillStyle = g; x.fillRect(0, 0, 64, 64); return new THREE.CanvasTexture(c); })();
+const pMat = new THREE.PointsMaterial({ size: 1.5, map: dotTex, vertexColors: true, transparent: true, opacity: .9, depthWrite: false, blending: THREE.AdditiveBlending });
 scene.add(new THREE.Points(pGeo, pMat));
 let pOwners = [];
 function seedParticles() {
@@ -417,12 +433,14 @@ function setCuisine(c, user) {
   if (user) chipBtns[c].scrollIntoView({ block: "nearest", inline: "center", behavior: reduce ? "auto" : "smooth" });
   const maxV = Math.max(1, ...areas.map((a) => { const x = idx[a + "|" + c]; return x ? x.votes : 0; }));
   const ranks = rankList(c), maxS = ranks[0][1] || 1;
+  const nowT = performance.now();
   areas.forEach((a) => { const t = towers[a], x = idx[a + "|" + c];
     const H = x ? 3 + 44 * Math.sqrt(x.votes / maxV) : 0.4;
+    t.h0 = t.h; t.g0 = t.gh; t.t0 = nowT + (reduce ? 0 : Math.hypot(t.g.position.x, t.g.position.z) * 9);
     t.th = H; t.tg = x && x.outlets ? Math.max(0.15, H * x.good / x.outlets) : 0.01;
     t.heat = x ? scoreOf(a, c) / maxS : 0;
     t.body.material.emissive.copy(COOL).lerp(HOT, Math.pow(t.heat, 0.8));
-    t.body.material.emissiveIntensity = 0.9 + 1.3 * t.heat;
+    t.body.material.emissiveIntensity = 0.9 + 1.3 * t.heat; t.edges.material.color.copy(t.body.material.emissive).multiplyScalar(1.4 + t.heat);
     t.val.textContent = x ? fmt(x.votes) + " · " + x.good + "/" + x.outlets + "★" : "none";
     t.div.classList.toggle("hot", t.heat > 0.6); t.div.classList.remove("me"); });
   const top = ranks.slice(0, innerWidth < 700 ? 4 : 7).map((r) => r[0]);
@@ -506,7 +524,7 @@ $("reveal").addEventListener("click", () => { setCuisine("Kerala", true); setTim
 // intro
 let started = false;
 function start() { if (started) return; started = true; $("intro").classList.add("off"); $("stage").classList.remove("pre"); setCuisine("Biryani", false);
-  if (gl) fly = { t0: performance.now(), d: reduce ? 1 : 2600, p0: camera.position.clone(), p1: START.clone(), c0: controls.target.clone(), c1: new THREE.Vector3(0, 4, 0), after: () => { controls.autoRotate = !reduce; } }; }
+  if (gl) fly = { spin: Math.PI * 1.15, t0: performance.now(), d: reduce ? 1 : 3400, p0: new THREE.Vector3(0, 230, 250), p1: START.clone(), c0: controls.target.clone(), c1: new THREE.Vector3(0, 4, 0), after: () => { controls.autoRotate = !reduce; } }; }
 $("go").addEventListener("click", start);
 $("intro").querySelector(".skip").addEventListener("click", () => { start(); });
 
@@ -519,6 +537,9 @@ addEventListener("resize", size); size();
 let last = performance.now(), visible = true;
 new IntersectionObserver((es) => { visible = es[0].isIntersecting; }).observe($("stage"));
 const ease = (p) => 1 - Math.pow(1 - p, 3);
+const easeIO = (p) => p < .5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2;
+const backOut = (p) => { const c = 1.9; return p >= 1 ? 1 : 1 + (c + 1) * Math.pow(p - 1, 3) + c * Math.pow(p - 1, 2); };
+let shake = 0;
 function frame(now) {
   requestAnimationFrame(frame); if (!gl || !visible) { last = now; return; }
   const dt = Math.min(0.05, (now - last) / 1000); last = now;
@@ -527,22 +548,31 @@ function frame(now) {
   diyaFlames.forEach((f, i) => { f.scale.set(1 + Math.sin(now / 90 + i) * .12, 1 + Math.sin(now / 70 + i * 2) * .22, 1); });
   for (let i = 0; i < LAN; i++) { const L = lanState[i]; if (!reduce) L.y += L.v * dt; if (L.y > 120) L.y = 0; lanD.position.set(L.x + Math.sin(now / 2000 + L.w) * 3, L.y, L.z); lanD.updateMatrix(); lanI.setMatrixAt(i, lanD.matrix); }
   lanI.instanceMatrix.needsUpdate = true;
-  const k = reduce ? 1 : 1 - Math.pow(0.0015, dt);
   areas.forEach((a, i) => { const t = towers[a];
-    t.h += (t.th - t.h) * k; t.gh += (t.tg - t.gh) * k;
+    const q = reduce ? 1 : Math.min(1, Math.max(0, (now - t.t0) / 1100)), e = backOut(q);
+    t.h = Math.max(0.01, t.h0 + (t.th - t.h0) * e); t.gh = Math.max(0.01, t.g0 + (t.tg - t.g0) * e);
+    t.edges.scale.y = t.h; t.wt.repeat.set(1, Math.max(1, Math.round(t.h / 1.7))); if (!reduce) t.wt.offset.y += dt * .02;
+    t.flash *= Math.pow(0.04, dt); t.body.material.emissiveIntensity = 1.9 + 1.6 * t.heat + t.flash * 3;
+    t.halo.material.opacity = t.heat > .6 ? (.35 + .3 * Math.sin(now / 380 + t.ph)) * t.heat : 0; t.halo.scale.setScalar(1 + .12 * Math.sin(now / 380 + t.ph));
     t.body.scale.y = Math.max(0.01, t.h); t.base.scale.y = Math.max(0.01, Math.min(t.gh, t.h)); t.base.scale.x = t.base.scale.z = 1.03;
-    t.cap.position.y = t.h + 0.12; t.cap.material.color.copy(t.body.material.emissive);
+    t.cap.position.y = t.h + 0.12; t.cap.material.color.copy(t.body.material.emissive).multiplyScalar(1.6);
     t.lab.position.y = t.h + 2.5; });
   if (pOwners.length) { for (let i = 0; i < PN; i++) { if (!pOwners[i]) continue; pPos[i * 3 + 1] += pVel[i] * dt; if (pPos[i * 3 + 1] > towers[pOwners[i]].h + 22) resetP(i, false); }
     pGeo.attributes.position.needsUpdate = true; pGeo.attributes.color.needsUpdate = true; }
   if (drop) { const p = Math.min(1, (now - drop.t0) / (reduce ? 1 : 650)); const t = towers[drop.a]; drop.to = t.h + 3.2;
     beacon.position.y = drop.from + (drop.to - drop.from) * (p * p);
-    if (p >= 1) { shock.position.set(t.g.position.x, t.h + .3, t.g.position.z); shock.userData.t0 = now; drop = null; } }
+    if (p >= 1) { shock.position.set(t.g.position.x, t.h + .3, t.g.position.z); shock.userData.t0 = now; t.flash = 1; shake = 1; drop = null; } }
   if (shock.userData.t0) { const p = (now - shock.userData.t0) / 900; if (p > 1) { shock.userData.t0 = 0; shock.material.opacity = 0; } else { shock.scale.setScalar(1 + p * 9); shock.material.opacity = 1 - p; } }
   pin.rotation.y += dt * 2; beam.material.opacity = .12 + .05 * Math.sin(now / 200);
-  if (fly) { const p = Math.min(1, (now - fly.t0) / fly.d), e = ease(p); camera.position.lerpVectors(fly.p0, fly.p1, e); controls.target.lerpVectors(fly.c0, fly.c1, e);
+  if (fly) { const p = Math.min(1, (now - fly.t0) / fly.d), e = fly.spin ? easeIO(p) : ease(p); controls.target.lerpVectors(fly.c0, fly.c1, e);
+    if (fly.spin) { const a0 = Math.atan2(fly.p0.x, fly.p0.z), a1 = Math.atan2(fly.p1.x, fly.p1.z) - fly.spin, r0 = Math.hypot(fly.p0.x, fly.p0.z), r1 = Math.hypot(fly.p1.x, fly.p1.z);
+      const a = a0 + (a1 - a0) * e, r = r0 + (r1 - r0) * e; camera.position.set(Math.sin(a) * r, fly.p0.y + (fly.p1.y - fly.p0.y) * e, Math.cos(a) * r); }
+    else camera.position.lerpVectors(fly.p0, fly.p1, e);
     if (p >= 1) { const f = fly; fly = null; f.after && f.after(); } }
-  controls.update(); composer.render(); labels.render(scene, camera);
+  controls.update();
+  if (shake > .01 && !reduce) { shake *= Math.pow(0.02, dt); camera.position.x += (Math.random() - .5) * shake * 1.2; camera.position.y += (Math.random() - .5) * shake * 1.2; }
+  core.intensity = 60 + 15 * Math.sin(now / 700);
+  composer.render(); labels.render(scene, camera);
 }
 requestAnimationFrame(frame);
 if (location.hash === "#play") start();

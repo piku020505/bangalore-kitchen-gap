@@ -54,6 +54,13 @@ python src/build_page.py
 - Ratings measure engagement, not orders, and older outlets have had longer to collect them.
 - There's no cost or rent data, so this covers where demand is going unmet. Whether a kitchen there would pay off is a separate question.
 
+## What I'd do next
+
+1. **Check the gap is still open.** The listings are from around 2019. I'd re-run the same pipeline on a fresh scrape of Kalyan Nagar and Kammanahalli before spending anything.
+2. **Add the cost side.** Pull rent, commission and packaging costs for the shortlisted catchments, so the answer moves from "demand is going unmet here" to "a kitchen here pays back in N months".
+3. **Run the cheap pilot from the memo.** Launch both brands as virtual brands from a partner kitchen that already delivers to the area. Judge it on the rating after the first 100 ratings, the repeat-order rate and weekly orders against the outlets in `outputs/`.
+4. **Blind taste test first.** Taste is the top complaint for both cuisines, so I'd test the menu against the best-rated Kerala and roll outlets nearby before going live.
+
 ## Other cases in this series
 
 All four, played as games: **[Case Files](https://case-files-pravin.vercel.app/)**

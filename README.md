@@ -6,8 +6,13 @@ A founder's office style case: if we can open **one** delivery-only kitchen in B
 
 **Short answer:** Kalyan Nagar + Kammanahalli, with two brands run from one kitchen, Kerala meals and rolls. Of the 30 Kerala outlets that deliver there, none is rated 4.0 or higher. Of the 32 roll outlets, one is. Between them, those outlets have collected 6,144 ratings, so people are clearly ordering.
 
-- 📄 **[Read the memo](memo.md)**: the recommendation, how I got there, and what I'd check before committing money
-- 🔎 **[Open the interactive explorer](https://piku020505.github.io/bangalore-kitchen-gap/)**: pick any cuisine and see where it is under-served
+[![Play](https://img.shields.io/badge/▶_PLAY-Kitchen_Wars-ff4f7b?style=for-the-badge)](https://piku020505.github.io/bangalore-kitchen-gap/) [![Memo](https://img.shields.io/badge/📄_Read_the_memo-1d1530?style=for-the-badge)](memo.md) [![All cases](https://img.shields.io/badge/All_case_files-ffb300?style=for-the-badge)](https://case-files-pravin.vercel.app/)
+
+**▶ [Play Kitchen Wars](https://piku020505.github.io/bangalore-kitchen-gap/)**: a 3D Bangalore where you pick a cuisine, drop your kitchen on any area and get a founder score from the data. Every number in it comes from the analysis in this repo. The full chart explorer is [here](https://piku020505.github.io/bangalore-kitchen-gap/evidence.html).
+
+[![Kitchen Wars gameplay](docs/preview.gif)](https://piku020505.github.io/bangalore-kitchen-gap/)
+
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white) ![statsmodels](https://img.shields.io/badge/statsmodels-4051b5) ![three.js](https://img.shields.io/badge/three.js-000000?logo=threedotjs&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black) ![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222?logo=githubpages&logoColor=white)
 
 ![Four cuisines draw extra attention, but few of the places selling them rate well](charts/1-demand-vs-quality.png)
 
@@ -29,7 +34,7 @@ A founder's office style case: if we can open **one** delivery-only kitchen in B
 | `src/analysis.py` | Cleaning, the demand model, catchment merging, the shortlist rule |
 | `src/reviews.py` | Complaint themes from review text |
 | `src/charts.py` | The two charts above |
-| `src/build_page.py`, `src/page_template.html` | Builds the explorer in `docs/` |
+| `src/build_page.py`, `src/game_template.html`, `src/page_template.html` | Builds the explorer in `docs/` |
 | `outputs/` | Every table the memo quotes, as CSV |
 
 ## Run it
@@ -50,6 +55,8 @@ python src/build_page.py
 - There's no cost or rent data, so this covers where demand is going unmet. Whether a kitchen there would pay off is a separate question.
 
 ## Other cases in this series
+
+All four, played as games: **[Case Files](https://case-files-pravin.vercel.app/)**
 
 - [What late deliveries cost a marketplace](https://github.com/piku020505/olist-late-deliveries) (Strategy & ops)
 - [Turning early grocery orders into a weekly habit](https://github.com/piku020505/instacart-habits) (Growth & CRM)

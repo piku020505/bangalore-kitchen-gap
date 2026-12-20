@@ -6,7 +6,7 @@ A founder's office style case: if we can open **one** delivery-only kitchen in B
 
 **Short answer:** Kalyan Nagar + Kammanahalli, with two brands run from one kitchen, Kerala meals and rolls. Of the 30 Kerala outlets that deliver there, none is rated 4.0 or higher. Of the 32 roll outlets, one is. Between them, those outlets have collected 6,144 ratings, so people are clearly ordering.
 
-[![Play](https://img.shields.io/badge/▶_PLAY-Kitchen_Wars-ff4f7b?style=for-the-badge)](https://piku020505.github.io/bangalore-kitchen-gap/) [![Memo](https://img.shields.io/badge/📄_Read_the_memo-1d1530?style=for-the-badge)](memo.md) [![All cases](https://img.shields.io/badge/All_case_files-ffb300?style=for-the-badge)](https://case-files-pravin.vercel.app/)
+[![Play](https://img.shields.io/badge/%E2%96%B6%20PLAY-Kitchen_Wars-ff4f7b?style=for-the-badge)](https://piku020505.github.io/bangalore-kitchen-gap/) [![Memo](https://img.shields.io/badge/Read_the_memo-1d1530?style=for-the-badge)](memo.md) [![All cases](https://img.shields.io/badge/All_case_files-ffb300?style=for-the-badge)](https://case-files-pravin.vercel.app/)
 
 **▶ [Play Kitchen Wars](https://piku020505.github.io/bangalore-kitchen-gap/)**: a 3D Bangalore where you pick a cuisine, drop your kitchen on any area and get a founder score from the data. Every number in it comes from the analysis in this repo. The full chart explorer is [here](https://piku020505.github.io/bangalore-kitchen-gap/evidence.html).
 

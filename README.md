@@ -1,6 +1,6 @@
 # Where to open one delivery kitchen in Bangalore
 
-[![Where to open one delivery kitchen in Bangalore](docs/cover.png)](https://piku020505.github.io/bangalore-kitchen-gap/)
+[![0/30, with a parotta as the zero](docs/cover-2027.jpg)](https://piku020505.github.io/bangalore-kitchen-gap/)
 
 A founder's office style case: if we can open **one** delivery-only kitchen in Bangalore, which area should it serve and what should it sell?
 
